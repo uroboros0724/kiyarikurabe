@@ -1,0 +1,1544 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="年収が上がらない、スキルが身につかない、働き方を変えたい。20代後半〜30代前半のITエンジニアが、転職で失敗しないための進め方と判断基準をまとめたガイドです。">
+<link rel="icon" href="data:,">
+<title>キャリくらべ｜ITエンジニアの転職ガイド</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  /* ============================================================
+     キャリくらべ — 編集されたガイドブック／専門誌の特集
+     生成りの地 × 藍色（主色）× 朱色（差し色・行動）× 山吹色（数字）
+     見出しは明朝、本文はゴシック。色面と余白でリズムを作る。
+     ============================================================ */
+  :root{
+    --bg:#f7f2e7;            /* 生成り */
+    --card:#fffdf8;          /* 白い紙面 */
+    --surface:#efe7d6;
+    --surface2:#e6dcc6;
+    --ink:#1c1a17;           /* 墨 */
+    --sub:#5c564c;
+    --indigo:#1b3358;        /* 藍 */
+    --indigo-deep:#12233f;
+    --indigo-ink:#fdf6e9;
+    --indigo-sub:#c3cede;
+    --pale-indigo:#e9edf4;
+    --accent:#bc3a24;        /* 朱 */
+    --accent-ink:#ffffff;
+    --yamabuki:#d99a26;      /* 山吹 */
+    --red:#bc3a24;
+    --line:#ddd2bc;
+    --line-strong:#1b3358;
+    --warn:#8a5a00; --warn-bg:#fdf0d3;
+    --footer-bg:#12233f; --footer-ink:#c3cede;
+    --shadow:0 18px 40px rgba(27,51,88,.14);
+    --serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
+    --sans:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14161d; --card:#1d2029; --surface:#232733; --surface2:#2b3040;
+      --ink:#f2ecdf; --sub:#b6b0a1;
+      --indigo:#16294a; --indigo-deep:#0d1a30; --indigo-ink:#fdf6e9; --indigo-sub:#aebdd2;
+      --pale-indigo:#232e45;
+      --accent:#d95336; --accent-ink:#ffffff; --yamabuki:#e0a83a; --red:#f08a72;
+      --line:#353a49; --line-strong:#8fa5c4;
+      --warn:#e8c476; --warn-bg:#332a12;
+      --footer-bg:#0d1a30; --footer-ink:#aebdd2;
+      --shadow:0 18px 40px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+    line-height:1.85;font-size:16.5px;-webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+  a{color:var(--accent)}
+  button{font-family:inherit;cursor:pointer}
+  :focus-visible{outline:3px solid var(--yamabuki);outline-offset:2px;border-radius:4px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  .narrow{max-width:780px;margin:0 auto;padding:0 28px}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+  h1,h2,h3{font-family:var(--serif)}
+
+  /* ---------- PRバー／ヘッダー ---------- */
+  .pr-bar{background:var(--indigo-deep);color:var(--indigo-sub);font-size:.74rem;letter-spacing:.02em}
+  .pr-bar-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:7px;padding-bottom:7px}
+  .pr-bar strong{color:var(--yamabuki);letter-spacing:.18em}
+  .pr-bar a{color:var(--indigo-ink);text-underline-offset:3px}
+  header.site{background:var(--bg);border-bottom:3px solid var(--indigo)}
+  .header-in{display:flex;align-items:center;gap:28px;padding-top:18px;padding-bottom:16px;flex-wrap:wrap}
+  .brand{text-decoration:none;color:var(--ink);margin-right:auto;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+  .brand-name{font-family:var(--serif);font-weight:900;font-size:1.65rem;letter-spacing:.06em;line-height:1.15}
+  .brand-name .dot{color:var(--accent)}
+  .brand-sub{font-size:.8rem;color:var(--sub);letter-spacing:.14em;font-weight:700}
+  nav.main{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+  nav.main a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.9rem;padding:9px 12px;min-height:42px;display:inline-flex;align-items:center;border-radius:999px}
+  nav.main a:hover{background:var(--pale-indigo);color:var(--indigo)}
+  @media (prefers-color-scheme:dark){nav.main a:hover{color:var(--indigo-ink)}}
+  nav.main a.cta{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
+
+  .view{display:none}
+  .view.active{display:block}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+  /* ---------- ボタン（1種類に統一） ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:56px;
+    padding:14px 32px;border-radius:999px;border:2px solid var(--accent);
+    font-weight:900;font-size:1rem;text-decoration:none;letter-spacing:.02em;
+    transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+  .btn-accent{background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 20px rgba(188,58,36,.28)}
+  .btn-accent:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(188,58,36,.34)}
+  .btn-ink{background:var(--indigo);border-color:var(--indigo);color:var(--indigo-ink)}
+  .btn-ink:hover{transform:translateY(-2px)}
+  .btn-outline{background:transparent;color:var(--indigo);border-color:var(--indigo)}
+  @media (prefers-color-scheme:dark){.btn-outline{color:var(--indigo-ink);border-color:var(--indigo-sub)}}
+  .btn-outline:hover{background:var(--pale-indigo)}
+  .text-link{font-weight:900;color:var(--indigo);text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--yamabuki)}
+  @media (prefers-color-scheme:dark){.text-link{color:var(--indigo-ink)}}
+  .text-link:hover{color:var(--accent)}
+  .pr-tag{font-size:.66rem;font-weight:900;letter-spacing:.16em;color:var(--accent);margin-right:8px;
+    border:1.5px solid currentColor;border-radius:4px;padding:1px 5px;vertical-align:2px}
+  .btn .pr-tag{color:inherit;opacity:.9}
+
+  /* ---------- 冒頭 ---------- */
+  .hero{position:relative;overflow:hidden;
+    background:
+      radial-gradient(circle at 88% -10%, rgba(217,154,38,.20), transparent 42%),
+      radial-gradient(circle at -8% 110%, rgba(27,51,88,.12), transparent 45%),
+      var(--bg)}
+  .hero-in{padding:64px 28px 72px;display:grid;grid-template-columns:1.18fr .82fr;gap:64px;align-items:center;position:relative}
+  .hero-kicker{display:inline-block;font-size:.84rem;font-weight:900;letter-spacing:.18em;color:var(--indigo);
+    background:var(--card);border:1.5px solid var(--indigo);border-radius:999px;padding:6px 16px;margin:0 0 24px}
+  @media (prefers-color-scheme:dark){.hero-kicker{color:var(--indigo-ink);border-color:var(--indigo-sub)}}
+  .hero h1{font-size:clamp(2.5rem,5.4vw,3.9rem);line-height:1.28;margin:0 0 22px;font-weight:900;letter-spacing:.02em;color:var(--indigo)}
+  @media (prefers-color-scheme:dark){.hero h1{color:var(--ink)}}
+  .hero h1::after{content:"";display:block;width:72px;height:6px;background:var(--yamabuki);border-radius:3px;margin-top:26px}
+  .hero p.lead{margin:0 0 26px;font-size:1.13rem;line-height:1.95;max-width:34em;font-weight:500}
+  .hero-checks{list-style:none;margin:0 0 34px;padding:0;display:grid;gap:12px;font-size:1rem;font-weight:700}
+  .hero-checks li{display:flex;gap:13px;align-items:center}
+  .hero-checks li::before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;
+    background:var(--indigo);color:var(--yamabuki);font-weight:900;font-size:.9rem;
+    display:inline-flex;align-items:center;justify-content:center}
+  .hero-actions{display:flex;gap:24px;flex-wrap:wrap;align-items:center}
+  .hero-actions .btn{font-size:1.06rem;padding:16px 38px}
+  .hero-note{font-size:.84rem;color:var(--sub);margin:16px 0 0}
+
+  /* 読み方の藍色パネル＋道のりSVG */
+  .spec{background:var(--indigo);color:var(--indigo-ink);border-radius:24px;padding:30px 30px 14px;box-shadow:var(--shadow)}
+  .spec h2{font-size:1.15rem;font-weight:900;margin:0 0 6px;letter-spacing:.06em}
+  .hero-art{display:block;width:100%;height:auto;margin:4px 0 10px}
+  .spec dl{margin:0}
+  .spec dl>div{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:11px 0;border-top:1px solid rgba(253,246,233,.22);font-size:.92rem}
+  .spec dt{color:var(--yamabuki);font-size:.8rem;font-weight:900;padding-top:2px}
+  .spec dd{margin:0}
+  .spec .red{color:#ffb59f;font-weight:700}
+  .guide-order{list-style:none;margin:0;padding:0}
+  .guide-order li{display:flex;gap:16px;padding:15px 2px;border-top:1px solid rgba(253,246,233,.22);font-size:.97rem;align-items:center}
+  .guide-order .no{flex:none;width:34px;height:34px;border-radius:50%;background:var(--yamabuki);color:var(--indigo-deep);
+    font-family:var(--serif);font-weight:900;font-size:1.05rem;display:inline-flex;align-items:center;justify-content:center}
+  .guide-order b{font-family:var(--serif);font-size:1.05rem;margin-right:8px}
+
+  /* ---------- セクション共通：色面のリズム ---------- */
+  section.block{padding:76px 0 84px}
+  section.sec-paper{background:var(--bg)}
+  section.sec-white{background:var(--card)}
+  section.sec-indigo{background:var(--indigo);color:var(--indigo-ink)}
+  .sec-head{margin-bottom:42px;max-width:44em}
+  .sec-head h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:0;font-weight:900;line-height:1.35;letter-spacing:.02em;color:var(--indigo)}
+  @media (prefers-color-scheme:dark){.sec-head h2{color:var(--ink)}}
+  .sec-head h2::before{content:"";display:block;width:56px;height:6px;background:var(--accent);border-radius:3px;margin-bottom:20px}
+  .sec-head p{margin:14px 0 0;color:var(--sub);font-size:1rem}
+  section.sec-indigo .sec-head h2{color:var(--indigo-ink)}
+  section.sec-indigo .sec-head h2::before{background:var(--yamabuki)}
+  section.sec-indigo .sec-head p{color:var(--indigo-sub)}
+
+  /* ---------- 悩み：大きな番号の2列ブロック ---------- */
+  section.sec-worries .wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  section.sec-worries .sec-head{grid-column:1/-1;margin-bottom:14px}
+  .worry-row{display:grid;grid-template-columns:64px 1fr;gap:20px;align-items:start;
+    background:var(--bg);border:1.5px solid var(--line);border-top:6px solid var(--indigo);
+    border-radius:18px;padding:30px 30px 32px;text-decoration:none;color:var(--ink);
+    transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+  .worry-row:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--indigo)}
+  .worry-row:nth-of-type(2){border-top-color:var(--accent)}
+  .worry-row:nth-of-type(3){border-top-color:var(--yamabuki)}
+  .worry-row:nth-of-type(4){border-top-color:var(--indigo)}
+  .worry-row .no{font-family:var(--serif);font-weight:900;font-size:2.5rem;line-height:1;color:var(--indigo)}
+  @media (prefers-color-scheme:dark){.worry-row .no{color:var(--yamabuki)}}
+  .worry-row h3{margin:4px 0 8px;font-size:1.28rem;font-weight:900;line-height:1.55}
+  .worry-row p{margin:0;color:var(--sub);font-size:.95rem}
+  .worry-row .go{grid-column:2;color:var(--accent);font-weight:900;font-size:.92rem;margin-top:14px}
+  .worry-row:hover h3{color:var(--accent)}
+
+  /* ---------- 手順：藍色の色面に縦の道のり ---------- */
+  .steps{list-style:none;margin:0;padding:0;counter-reset:step;position:relative;max-width:820px}
+  .steps::before{content:"";position:absolute;left:27px;top:34px;bottom:34px;width:3px;
+    background:repeating-linear-gradient(to bottom,var(--yamabuki) 0 8px,transparent 8px 16px);opacity:.85}
+  .steps li{counter-increment:step;display:grid;grid-template-columns:56px 1fr;gap:26px;padding:20px 0;position:relative;align-items:start}
+  .steps li::before{content:counter(step);z-index:1;width:56px;height:56px;border-radius:50%;
+    background:var(--yamabuki);color:var(--indigo-deep);font-family:var(--serif);font-weight:900;font-size:1.5rem;
+    display:inline-flex;align-items:center;justify-content:center;box-shadow:0 0 0 6px var(--indigo)}
+  .steps h3{margin:8px 0 5px;font-size:1.3rem;font-weight:900;line-height:1.5;color:var(--indigo-ink)}
+  .steps p{margin:0;color:var(--indigo-sub);font-size:.98rem;max-width:44em}
+  .steps p b{color:var(--indigo-ink);font-weight:900;border-bottom:3px solid var(--yamabuki)}
+  section.sec-indigo .table-note{color:var(--indigo-sub);margin-top:26px}
+  section.sec-indigo .text-link{color:var(--yamabuki);text-decoration-color:var(--yamabuki)}
+
+  /* ---------- 判断基準 ---------- */
+  .criteria{display:grid;grid-template-columns:1fr 1fr;gap:22px;counter-reset:crit}
+  .criteria>div{counter-increment:crit;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:28px 30px;position:relative;overflow:hidden}
+  .criteria>div::after{content:counter(crit,decimal-leading-zero);position:absolute;right:18px;top:6px;
+    font-family:var(--serif);font-weight:900;font-size:3.2rem;color:var(--pale-indigo);line-height:1;z-index:0}
+  .criteria h3{margin:0 0 8px;font-size:1.22rem;font-weight:900;color:var(--indigo);position:relative;z-index:1}
+  @media (prefers-color-scheme:dark){.criteria h3{color:var(--ink)}}
+  .criteria p{margin:0;color:var(--sub);font-size:.96rem;position:relative;z-index:1}
+
+  /* ---------- 記事リスト ---------- */
+  .article-row{display:grid;grid-template-columns:150px 1fr 44px;gap:26px;align-items:center;
+    padding:28px 10px;border-bottom:1.5px solid var(--line);text-decoration:none;color:var(--ink);
+    transition:background .15s ease}
+  .article-row:first-of-type{border-top:1.5px solid var(--line)}
+  .article-row::after{content:"→";width:44px;height:44px;border-radius:50%;border:2px solid var(--indigo);
+    color:var(--indigo);font-weight:900;display:inline-flex;align-items:center;justify-content:center;
+    transition:background .15s ease,color .15s ease}
+  @media (prefers-color-scheme:dark){.article-row::after{border-color:var(--indigo-sub);color:var(--indigo-ink)}}
+  .article-row:hover{background:var(--bg)}
+  .article-row:hover::after{background:var(--accent);border-color:var(--accent);color:#fff}
+  .article-row .cat{font-size:.8rem;color:var(--sub);line-height:1.7}
+  .article-row .cat b{display:block;color:var(--accent);font-size:.86rem;letter-spacing:.14em;margin-bottom:4px}
+  .article-row h3{font-size:1.42rem;margin:0 0 6px;font-weight:900;line-height:1.5}
+  .article-row:hover h3{color:var(--accent)}
+  .article-row p{margin:0;color:var(--sub);font-size:.95rem;max-width:42em}
+  .article-row .meta{font-size:.8rem;color:var(--sub);font-weight:700}
+
+  /* ---------- 表（相談先・比較） ---------- */
+  table.plain,.compare-table{width:100%;border-collapse:separate;border-spacing:0;font-size:.95rem;
+    background:var(--card);border:1.5px solid var(--line);border-radius:18px;overflow:hidden}
+  table.plain th,table.plain td,.compare-table th,.compare-table td{
+    padding:18px 22px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);line-height:1.75}
+  table.plain thead th,.compare-table thead th{background:var(--indigo);color:var(--indigo-ink);
+    font-size:.84rem;font-weight:900;letter-spacing:.1em;border-bottom:none;padding-top:15px;padding-bottom:15px}
+  table.plain tbody tr:nth-child(even),.compare-table tbody tr:nth-child(even){background:var(--bg)}
+  table.plain tbody tr:last-child th,table.plain tbody tr:last-child td,
+  .compare-table tbody tr:last-child th,.compare-table tbody tr:last-child td{border-bottom:none}
+  table.plain tbody th,.compare-table tbody th{font-family:var(--serif);font-weight:900;font-size:1.02rem;color:var(--indigo)}
+  @media (prefers-color-scheme:dark){table.plain tbody th,.compare-table tbody th{color:var(--ink)}}
+  table.plain .num{font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .table-note{font-size:.84rem;color:var(--sub);margin:14px 0 0;line-height:1.75}
+  .table-note .red{color:var(--red);font-weight:700}
+  .compare-table{margin:24px 0}
+
+  /* ---------- CTA色面 ---------- */
+  .cta-band{margin:52px 0 0;background:var(--indigo);color:var(--indigo-ink);border-radius:24px;
+    padding:40px 44px;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;box-shadow:var(--shadow)}
+  .cta-band h2{margin:0 0 8px;font-size:1.5rem;font-weight:900;line-height:1.55;color:var(--indigo-ink)}
+  .cta-band p{margin:0;color:var(--indigo-sub);max-width:36em;font-size:.96rem}
+  .cta-band .btn{white-space:nowrap}
+  .about-link{color:var(--sub);font-size:.92rem;margin:30px 0 0}
+
+  /* ---------- 条件チェック ---------- */
+  .diag-head{padding:64px 0 6px}
+  .diag-head h1{font-size:clamp(1.9rem,4.4vw,2.6rem);font-weight:900;margin:0 0 16px;line-height:1.4;color:var(--indigo)}
+  @media (prefers-color-scheme:dark){.diag-head h1{color:var(--ink)}}
+  .diag-head h1::before{content:"";display:block;width:56px;height:6px;background:var(--accent);border-radius:3px;margin-bottom:22px}
+  .diag-head p{color:var(--sub);margin:0;max-width:42em;font-size:.98rem}
+  .diag-box{background:var(--card);border:1.5px solid var(--line);border-radius:24px;
+    padding:38px 40px 42px;margin:34px 0 84px;box-shadow:var(--shadow)}
+  .diag-progress{height:8px;background:var(--surface);border-radius:99px;overflow:hidden;margin-bottom:12px}
+  .diag-progress i{display:block;height:100%;background:linear-gradient(90deg,var(--yamabuki),var(--accent));border-radius:99px;transition:width .3s ease;width:0}
+  .diag-meta{display:flex;justify-content:space-between;font-size:.82rem;color:var(--sub);font-weight:700;margin-bottom:28px;font-variant-numeric:tabular-nums}
+  .diag-q{font-size:1.55rem;font-weight:900;margin:0 0 8px;line-height:1.5}
+  .diag-qsub{color:var(--sub);font-size:.9rem;margin:0 0 22px}
+  .diag-opts{display:grid;gap:12px}
+  .diag-opt{text-align:left;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:16px;
+    padding:17px 20px;font-size:1.02rem;font-weight:700;min-height:60px;line-height:1.55;
+    display:flex;align-items:center;gap:15px;width:100%;transition:border-color .15s ease,background .15s ease,transform .15s ease}
+  .diag-opt small{display:block;font-weight:400;color:var(--sub);font-size:.84rem;margin-top:2px}
+  .diag-opt:hover{border-color:var(--indigo);transform:translateY(-1px)}
+  .diag-opt.selected{border-color:var(--accent);background:var(--warn-bg)}
+  .diag-opt .radio{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--sub)}
+  .diag-opt.selected .radio{border-color:var(--accent);background:radial-gradient(circle,var(--accent) 0 6px,transparent 7px)}
+  .diag-nav{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:28px;flex-wrap:wrap}
+  .diag-nav .btn{min-height:52px;padding:11px 26px;font-size:.95rem}
+  .diag-nav .btn[disabled]{opacity:.35;cursor:not-allowed}
+  .diag-nav .hint{font-size:.82rem;color:var(--sub)}
+
+  .profile-line{background:var(--pale-indigo);border-radius:14px;padding:16px 20px;font-size:.92rem;margin-bottom:26px;line-height:1.8}
+  .profile-line strong{display:block;font-size:.74rem;letter-spacing:.16em;color:var(--indigo);margin-bottom:3px}
+  @media (prefers-color-scheme:dark){.profile-line strong{color:var(--yamabuki)}}
+  .result-summary{margin-bottom:30px;font-size:.98rem;background:var(--bg);border:1.5px solid var(--line);border-radius:16px;padding:22px 24px}
+  .result-summary strong{display:block;font-family:var(--serif);font-size:1.35rem;font-weight:900;margin-bottom:8px;line-height:1.55;color:var(--indigo)}
+  @media (prefers-color-scheme:dark){.result-summary strong{color:var(--ink)}}
+  .next-steps{margin:36px 0 10px;background:var(--indigo);color:var(--indigo-ink);border-radius:18px;padding:28px 30px}
+  .next-steps h3{margin:0 0 14px;font-size:1.15rem;font-weight:900;color:var(--yamabuki)}
+  .next-steps ul{margin:0;padding-left:1.3em;font-size:.95rem}
+  .next-steps li{margin-bottom:8px}
+  .result-card{border:2px solid var(--line);border-radius:20px;padding:28px 30px 30px;margin-bottom:18px;background:var(--card)}
+  .result-card.first{border-color:var(--accent);box-shadow:var(--shadow)}
+  .result-rank{display:flex;align-items:center;gap:18px;margin-bottom:6px}
+  .rank-badge{flex:none;width:52px;height:52px;border-radius:50%;background:var(--surface);color:var(--sub);
+    font-family:var(--serif);font-weight:900;font-size:1.45rem;display:inline-flex;align-items:center;justify-content:center}
+  .rank-badge.first{background:var(--accent);color:#fff}
+  .result-card h3{margin:0;font-size:1.45rem;font-weight:900;line-height:1.45}
+  .result-card .operator{font-size:.84rem;color:var(--sub);margin:4px 0 0}
+  .verdict{font-family:var(--sans);font-size:.76rem;font-weight:900;letter-spacing:.06em;margin-left:12px;vertical-align:4px;
+    border-radius:999px;padding:3px 12px;background:var(--surface);color:var(--sub)}
+  .verdict.ok{background:var(--indigo);color:var(--yamabuki)}
+  .verdict.maybe{background:var(--warn-bg);color:var(--warn)}
+  .verdict.no{background:var(--surface);color:var(--sub)}
+  .fit-label{font-size:.82rem;font-weight:900;letter-spacing:.12em;color:var(--indigo);margin:20px 0 8px}
+  @media (prefers-color-scheme:dark){.fit-label{color:var(--yamabuki)}}
+  .reason-list{margin:0;padding-left:1.25em;font-size:.96rem}
+  .reason-list li{margin-bottom:5px}
+  .caution{background:var(--warn-bg);border-radius:14px;padding:16px 20px;font-size:.92rem;margin-top:18px;line-height:1.8}
+  .caution strong{color:var(--warn)}
+  .no-apply{margin-top:16px;font-size:.92rem;color:var(--sub);background:var(--bg);border-radius:14px;padding:16px 20px;line-height:1.85}
+  .apply-note{font-size:.8rem;color:var(--sub);margin:11px 0 0;line-height:1.7}
+
+  /* ---------- 記事 ---------- */
+  .article-hero{padding:64px 0 0}
+  .article-hero .cat{display:inline-block;font-size:.82rem;font-weight:900;letter-spacing:.18em;color:var(--accent);
+    border:1.5px solid var(--accent);border-radius:999px;padding:5px 16px}
+  .article-hero h1{font-size:clamp(2rem,5vw,3rem);line-height:1.45;font-weight:900;margin:24px 0 20px;color:var(--indigo)}
+  @media (prefers-color-scheme:dark){.article-hero h1{color:var(--ink)}}
+  .article-hero .meta{color:var(--sub);font-size:.84rem;border-top:2px solid var(--indigo);border-bottom:1px solid var(--line);padding:12px 0}
+  .article-hero .lead{font-size:1.1rem;margin:30px 0 0;line-height:2;font-weight:500}
+  .toc{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:24px 28px 14px;margin:36px 0 8px}
+  .toc h2{font-size:.84rem;margin:0 0 10px;font-weight:900;letter-spacing:.18em;color:var(--indigo);font-family:var(--sans)}
+  @media (prefers-color-scheme:dark){.toc h2{color:var(--yamabuki)}}
+  .toc ol{margin:0;padding:0;list-style:none;counter-reset:toc}
+  .toc li{counter-increment:toc;border-bottom:1px dotted var(--line)}
+  .toc li:last-child{border-bottom:none}
+  .toc a{color:var(--ink);text-decoration:none;display:flex;gap:16px;padding:10px 2px;font-size:.95rem;font-weight:500}
+  .toc a::before{content:counter(toc,decimal-leading-zero);color:var(--accent);font-family:var(--serif);font-weight:900}
+  .toc a:hover{color:var(--accent)}
+  .prose{padding-bottom:20px;font-size:1.02rem}
+  .prose h2{font-size:1.65rem;font-weight:900;margin:60px 0 20px;line-height:1.5;scroll-margin-top:24px;color:var(--indigo)}
+  @media (prefers-color-scheme:dark){.prose h2{color:var(--ink)}}
+  .prose h2::before{content:"";display:block;width:48px;height:6px;background:var(--yamabuki);border-radius:3px;margin-bottom:18px}
+  .prose h3{font-size:1.22rem;font-weight:900;margin:36px 0 10px;line-height:1.6}
+  .prose p{margin:0 0 18px}
+  .prose ul,.prose ol{margin:0 0 18px;padding-left:1.45em}
+  .prose li{margin-bottom:8px}
+  .prose .note{font-size:.84rem;color:var(--sub);background:var(--card);border:1px solid var(--line);
+    border-radius:12px;padding:14px 18px;margin:24px 0;line-height:1.85}
+  .prose .note::before{content:"※ ";color:var(--accent);font-weight:900}
+  .example{background:var(--pale-indigo);border-radius:18px;padding:26px 30px;margin:28px 0}
+  .example .ex-label{font-size:.8rem;font-weight:900;letter-spacing:.14em;color:var(--indigo);margin-bottom:10px}
+  @media (prefers-color-scheme:dark){.example .ex-label{color:var(--yamabuki)}}
+  .example p{margin:0 0 12px;font-size:.97rem}
+  .example p:last-child{margin-bottom:0}
+  .voice-quote{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:28px 32px;margin:28px 0;position:relative}
+  .voice-quote::before{content:"“";font-family:var(--serif);font-size:3.4rem;font-weight:900;color:var(--yamabuki);
+    position:absolute;top:2px;left:20px;line-height:1}
+  .voice-quote p{margin:18px 0 14px;font-family:var(--serif);font-size:1.06rem;line-height:1.95}
+  .voice-quote cite{font-style:normal;font-size:.84rem;color:var(--sub);line-height:1.8;display:block}
+
+  .page-hero{padding:64px 0 8px}
+  .page-hero h1{font-size:clamp(2rem,5vw,2.9rem);font-weight:900;margin:0 0 16px;line-height:1.4;color:var(--indigo)}
+  @media (prefers-color-scheme:dark){.page-hero h1{color:var(--ink)}}
+  .page-hero h1::before{content:"";display:block;width:56px;height:6px;background:var(--accent);border-radius:3px;margin-bottom:24px}
+  .page-hero p{color:var(--sub);margin:0;max-width:44em;font-size:1rem}
+  .info-table{width:100%;border-collapse:separate;border-spacing:0;margin:28px 0 12px;
+    background:var(--card);border:1.5px solid var(--line);border-radius:18px;overflow:hidden}
+  .info-table th,.info-table td{padding:17px 22px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:.96rem;line-height:1.85}
+  .info-table tr:last-child th,.info-table tr:last-child td{border-bottom:none}
+  .info-table th{width:26%;font-family:var(--serif);font-weight:900;color:var(--indigo);background:var(--bg)}
+  @media (prefers-color-scheme:dark){.info-table th{color:var(--ink)}}
+  #view-articles section.block{padding-top:36px}
+  #view-about .cta-band,#view-article-age .cta-band,#view-article-purpose .cta-band,
+  #view-article-regret .cta-band,#view-articles .cta-band{margin-bottom:84px}
+
+  /* ---------- フッター ---------- */
+  footer.site{background:var(--footer-bg);color:var(--footer-ink)}
+  .footer-in{padding:60px 28px 44px;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px}
+  footer.site .brand-name{color:var(--indigo-ink);font-size:1.5rem}
+  footer.site .brand-name .dot{color:var(--yamabuki)}
+  footer.site p{font-size:.87rem;margin:14px 0 0;line-height:1.9;max-width:32em}
+  footer.site .pr-tag{color:var(--yamabuki)}
+  footer.site h3{color:var(--indigo-ink);font-size:.86rem;margin:4px 0 14px;font-weight:900;letter-spacing:.14em;font-family:var(--sans)}
+  footer.site ul{list-style:none;margin:0;padding:0}
+  footer.site ul a{color:var(--footer-ink);text-decoration:none;display:inline-block;padding:5px 0;font-size:.9rem}
+  footer.site ul a:hover{color:var(--yamabuki);text-decoration:underline;text-underline-offset:4px}
+  .copyright{border-top:1px solid rgba(253,246,233,.18);padding:18px 0;font-size:.79rem}
+  .copyright-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  .toast{position:fixed;left:50%;bottom:calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    transform:translate(-50%,16px);background:var(--indigo-deep);color:var(--indigo-ink);border-radius:14px;
+    padding:15px 24px;font-size:.92rem;font-weight:700;opacity:0;pointer-events:none;
+    transition:opacity .25s ease,transform .25s ease;z-index:100;max-width:min(92vw,480px);text-align:center;line-height:1.65;box-shadow:var(--shadow)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ---------- レスポンシブ ---------- */
+  @media (max-width:900px){
+    .hero-in{grid-template-columns:1fr;padding:48px 28px 56px;gap:44px}
+    .spec{max-width:560px}
+    .footer-in{grid-template-columns:1fr;gap:32px}
+    .cta-band{grid-template-columns:1fr;padding:34px 30px}
+    .cta-band .btn{width:100%}
+  }
+  @media (max-width:720px){
+    section.sec-worries .wrap{grid-template-columns:1fr}
+    .criteria{grid-template-columns:1fr}
+    .article-row{grid-template-columns:1fr 40px;gap:8px 16px;padding:24px 4px}
+    .article-row .cat{grid-column:1/-1}
+    .article-row .cat b{display:inline;margin-right:12px}
+    .article-row h3{font-size:1.26rem}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    .wrap,.narrow{padding-left:20px;padding-right:20px}
+    .hero-in{padding:38px 20px 48px}
+    .hero h1{font-size:2.35rem}
+    .hero p.lead{font-size:1.05rem}
+    .hero-actions{gap:18px}
+    .hero-actions .btn{width:100%;min-height:60px}
+    .spec{padding:24px 22px 8px;border-radius:20px}
+    .brand-sub{display:none}
+    .brand-name{font-size:1.45rem}
+    .header-in{gap:6px;padding-top:14px;padding-bottom:12px}
+    nav.main a{padding:8px 9px;font-size:.86rem}
+    .pr-bar-in .pr-date{display:none}
+    section.block{padding:56px 0 64px}
+    .sec-head{margin-bottom:32px}
+    .worry-row{grid-template-columns:48px 1fr;gap:14px;padding:24px 22px 26px}
+    .worry-row .no{font-size:2rem}
+    .worry-row h3{font-size:1.16rem}
+    .steps::before{left:22px}
+    .steps li{grid-template-columns:46px 1fr;gap:18px;padding:16px 0}
+    .steps li::before{width:46px;height:46px;font-size:1.25rem;box-shadow:0 0 0 5px var(--indigo)}
+    .steps h3{font-size:1.16rem;margin-top:6px}
+    table.plain thead,.compare-table thead{display:none}
+    table.plain,table.plain tbody,table.plain tr,table.plain th,table.plain td,
+    .compare-table,.compare-table tbody,.compare-table tr,.compare-table th,.compare-table td{display:block;width:100%}
+    table.plain tr,.compare-table tr{border-bottom:2px solid var(--line);padding:12px 20px}
+    table.plain tbody tr:last-child,.compare-table tbody tr:last-child{border-bottom:none}
+    table.plain th,table.plain td,.compare-table th,.compare-table td{border-bottom:none;padding:5px 0;background:transparent!important}
+    table.plain td::before,.compare-table td::before{content:attr(data-label);display:block;font-size:.72rem;font-weight:900;letter-spacing:.1em;color:var(--accent);margin-bottom:2px}
+    .info-table th,.info-table td{display:block;width:100%}
+    .info-table th{border-bottom:none;padding-bottom:3px}
+    .info-table td{padding-top:0}
+    .diag-box{padding:28px 20px 32px;border-radius:20px}
+    .diag-q{font-size:1.3rem}
+    .result-card{padding:24px 20px}
+    .result-card h3{font-size:1.28rem}
+    .verdict{display:inline-block;margin:8px 0 0}
+    .article-hero{padding-top:44px}
+    .page-hero,.diag-head{padding-top:44px}
+    .prose h2{font-size:1.42rem;margin-top:48px}
+    .cta-band{padding:30px 24px;border-radius:20px}
+    .footer-in{padding:48px 20px 36px}
+    .copyright{padding-left:20px;padding-right:20px}
+  }
+</style>
+</head>
+<body>
+
+<div class="pr-bar"><div class="wrap pr-bar-in"><span><strong>PR</strong>　本サイトは広告を含みます（<a href="#/about">広告について</a>）</span><span class="pr-date">最終更新：2026年12月11日</span></div></div>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="#/">
+      <span class="brand-name">キャリくらべ<span class="dot">.</span></span>
+      <span class="brand-sub">ITエンジニアの転職ガイド</span>
+    </a>
+    <nav class="main" aria-label="メインナビゲーション">
+      <a href="#worries">悩みから読む</a>
+      <a href="#steps">進め方</a>
+      <a href="#/articles">ガイド記事</a>
+      <a href="#/about">運営者について</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== TOP ===================== -->
+<div class="view" id="view-home">
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="hero-kicker">20代後半〜30代前半のITエンジニアへ</p>
+        <h1>ITエンジニアの転職ガイド</h1>
+        <p class="lead">年収が上がらない。スキルが身につかない。働き方を変えたい。<br>転職で失敗しないための進め方と、求人や相談先を選ぶ判断基準をまとめました。</p>
+        <ul class="hero-checks">
+          <li>自分の悩みに近い話から読める</li>
+          <li>転職を進める手順と、つまずきやすい点が分かる</li>
+          <li>求人の条件を、どこまで確認すべきか分かる</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#worries">自分の悩みから読む</a>
+          <a class="text-link" href="#steps">転職の進め方を見る</a>
+        </div>
+        <p class="hero-note">まず読んで整理するためのサイトです。相談先の紹介は、後半に選択肢として置いています。</p>
+      </div>
+      <aside class="spec" aria-label="このガイドの読み方">
+        <h2>このガイドの読み方</h2>
+        <svg class="hero-art" viewBox="0 0 440 150" role="img" aria-label="悩みから選択肢へ進む道のりの図">
+          <circle cx="392" cy="34" r="20" fill="#d99a26"/>
+          <path d="M14 132 H96 V104 H178 V78 H260 V52 H342 V30 H426" fill="none" stroke="#fdf6e9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 9"/>
+          <path d="M96 104 C150 128 210 118 260 52" fill="none" stroke="#d99a26" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
+          <circle cx="14" cy="132" r="7" fill="#bc3a24" stroke="#fdf6e9" stroke-width="2.5"/>
+          <circle cx="178" cy="78" r="6" fill="#1b3358" stroke="#fdf6e9" stroke-width="2.5"/>
+          <circle cx="342" cy="30" r="6" fill="#1b3358" stroke="#fdf6e9" stroke-width="2.5"/>
+          <path d="M14 146 H426" stroke="rgba(253,246,233,.35)" stroke-width="1.5"/>
+        </svg>
+        <ol class="guide-order">
+          <li><span class="no">1</span><span><b>悩み</b>　近いものを選ぶ</span></li>
+          <li><span class="no">2</span><span><b>進め方</b>　全体の手順をつかむ</span></li>
+          <li><span class="no">3</span><span><b>判断基準</b>　求人の見方を知る</span></li>
+          <li><span class="no">4</span><span><b>選択肢</b>　必要なら相談先を検討する</span></li>
+        </ol>
+      </aside>
+    </div>
+  </div>
+
+  <section class="block sec-white sec-worries" id="worries">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>よくある悩み</h2>
+        <p>近いものから読んでください。根拠は公開調査と公開投稿で、出典を付けています。</p>
+      </div>
+      <a class="worry-row" href="#/article-purpose">
+        <span class="no">01</span>
+        <span><h3>経験は増えたのに、年収が止まっている</h3>
+        <p>今の年収が相場と比べてどうなのか。上げるには何が足りないのか。</p></span>
+        <span class="go">読む →</span>
+      </a>
+      <a class="worry-row" href="#/article-regret">
+        <span class="no">02</span>
+        <span><h3>今の仕事で、スキルが伸びていない</h3>
+        <p>決まった作業の繰り返しで、この先通用するか不安。移った先でも同じにならないか。</p></span>
+        <span class="go">読む →</span>
+      </a>
+      <a class="worry-row" href="#/article-purpose">
+        <span class="no">03</span>
+        <span><h3>残業と評価に、納得できていない</h3>
+        <p>働き方を変えたい。でも年収を下げたくはない。どちらを優先すべきか。</p></span>
+        <span class="go">読む →</span>
+      </a>
+      <a class="worry-row" href="#/article-age">
+        <span class="no">04</span>
+        <span><h3>転職したいが、何から始めればいいか分からない</h3>
+        <p>年代によって使える相談先も、武器になる経験も変わります。</p></span>
+        <span class="go">読む →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="block sec-indigo" id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>転職をうまく進める手順</h2>
+        <p>順番を間違えると、後悔の原因になります。各ステップで失敗しやすい点を添えました。</p>
+      </div>
+      <ol class="steps">
+        <li><div><h3>現状を整理する</h3><p>不満を並べるだけでなく、<b>変えたいことの順番</b>を決める。年収・働き方・仕事内容のどれが1位か。</p></div></li>
+        <li><div><h3>自分の市場価値を知る</h3><p>年収相場は調べ方で大きく変わります。<b>単一の「相場○万円」</b>を鵜呑みにしない。</p></div></li>
+        <li><div><h3>求人の実態を見極める</h3><p>求人票の技術や業務は「使用実績」のことも。<b>日常使う技術と最初の3か月の仕事</b>を聞く。</p></div></li>
+        <li><div><h3>書類と面接の準備をする</h3><p>プロジェクトごとに規模・役割・成果を数字で。転職理由は<b>「次に何をしたいか」</b>の形で。</p></div></li>
+        <li><div><h3>条件を確認してから承諾する</h3><p>年収の内訳（固定残業・賞与実績・試用期間）を<b>書面で</b>。口頭の説明だけで決めない。</p></div></li>
+        <li><div><h3>退職と引き継ぎを進める</h3><p>承諾後に退職時期を決める。引き継ぎの段取りを先に置くと、最後まで揉めにくい。</p></div></li>
+      </ol>
+      <p class="table-note">詳しくは<a class="text-link" href="#/article-regret">後悔しやすいパターンの記事</a>にまとめています。</p>
+    </div>
+  </section>
+
+  <section class="block sec-paper" id="criteria">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>求人を選ぶ判断基準</h2>
+        <p>応募や承諾の前に、ここだけは確認してください。</p>
+      </div>
+      <div class="criteria">
+        <div><h3>年収の内訳</h3><p>固定給・固定残業時間・賞与実績・試用期間の給与。「年収450万円〜」の中身を見る。</p></div>
+        <div><h3>仕事内容の実態</h3><p>日常使う技術とバージョン、コードレビューの有無、最初の3か月の担当業務。</p></div>
+        <div><h3>評価と昇給の仕組み</h3><p>何で評価され、給与にどう反映されるか。曖昧な答えは、それ自体が材料です。</p></div>
+        <div><h3>働き方の実態</h3><p>残業の実績、リモートの頻度、チーム人数。求人票の「目安」だけで判断しない。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>ガイド記事</h2>
+        <p>3本だけです。体験談は創作していません。</p>
+      </div>
+      <a class="article-row" href="#/article-regret">
+        <span class="cat"><b>失敗回避</b>2026年12月11日更新</span>
+        <span>
+          <h3>年収は上がったのに、辞めたくなった人たち</h3>
+          <p>後悔の内訳と、仕事内容・技術環境・年収の見方。</p>
+          <span class="meta">読了目安 約7分</span>
+        </span>
+      </a>
+      <a class="article-row" href="#/article-age">
+        <span class="cat"><b>年代</b>2026年12月11日更新</span>
+        <span>
+          <h3>28歳と34歳では、使える窓口が違う</h3>
+          <p>年代で変わる相談先と、武器になる経験。</p>
+          <span class="meta">読了目安 約5分</span>
+        </span>
+      </a>
+      <a class="article-row" href="#/article-purpose">
+        <span class="cat"><b>目的</b>2026年12月11日更新</span>
+        <span>
+          <h3>年収か、残業か、技術か。先に決めるのは順番</h3>
+          <p>目的ごとに変わる、準備しておく数字と質問。</p>
+          <span class="meta">読了目安 約5分</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <section class="block sec-paper">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>相談先という選択肢</h2>
+        <p>一人で進めにくい場合の選択肢として、転職サービスを3件だけ載せています。対象が合わないものは、合わないと書きます。</p>
+      </div>
+      <div id="service-rows"></div>
+      <p class="table-note">対象条件は2026年12月11日時点の提示情報です。変わることもあるので、公式サイトで確認してください。</p>
+      <div class="cta-band">
+        <div>
+          <h2>自分に合う進め方と相談先を、6問で確認できます</h2>
+          <p>合う相談先がなければ、そう出します。回答はブラウザの中だけで処理します。</p>
+        </div>
+        <a class="btn btn-accent" href="#/diagnosis">チェックを始める（6問・約1分）</a>
+      </div>
+      <p class="about-link">このガイドの作り方、広告について、調べた方法は<a class="text-link" href="#/about">運営者について</a>に書いています。</p>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== DIAGNOSIS ===================== -->
+<div class="view" id="view-diagnosis">
+  <div class="narrow">
+    <div class="diag-head">
+      <h1>自分に合う進め方チェック（6問）</h1>
+      <p>今の状況から、次にやることと、登録する価値のある相談先があるかどうかが出ます。合わない相談先にはボタンを出しません。回答はこのブラウザの中だけで処理し、送信しません。</p>
+    </div>
+    <div class="diag-box" id="diag-box" aria-live="polite"></div>
+  </div>
+</div>
+
+<!-- ===================== ARTICLES ===================== -->
+<div class="view" id="view-articles">
+  <div class="wrap">
+    <div class="page-hero">
+      <h1>ガイド記事</h1>
+      <p>3本だけです。体験談は創作していません。根拠は公開調査と公開投稿で、出典と留保を付けています。</p>
+    </div>
+    <section class="block" style="padding-top:34px">
+      <a class="article-row" href="#/article-regret">
+        <span class="cat"><b>失敗回避</b>2026.12.11</span>
+        <span>
+          <h3>年収は上がったのに、辞めたくなった人たち</h3>
+          <p>後悔59.7%の内訳、SESと自社開発のギャップ、年収相場の読み方、エージェントの使い方。</p>
+          <span class="meta">読了目安 約7分</span>
+        </span>
+      </a>
+      <a class="article-row" href="#/article-age">
+        <span class="cat"><b>年代</b>2026.12.11</span>
+        <span>
+          <h3>28歳と34歳では、使える窓口が違う</h3>
+          <p>年代で変わる対象条件と武器になる経験。35歳以上と学生の扱いも書いています。</p>
+          <span class="meta">読了目安 約5分</span>
+        </span>
+      </a>
+      <a class="article-row" href="#/article-purpose">
+        <span class="cat"><b>目的</b>2026.12.11</span>
+        <span>
+          <h3>年収か、残業か、技術か。先に決めるのは順番</h3>
+          <p>目的ごとに変わる、登録前に持っておく数字と担当者への質問。</p>
+          <span class="meta">読了目安 約5分</span>
+        </span>
+      </a>
+      <div class="cta-band">
+        <div>
+          <h2>読んだあとに、自分の進め方を確認できます</h2>
+          <p>6問で、次にやることと合う相談先があるかどうかが出ます。</p>
+        </div>
+        <a class="btn btn-accent" href="#/diagnosis">チェックを始める（6問・約1分）</a>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ===================== ARTICLE: AGE ===================== -->
+<div class="view" id="view-article-age">
+  <div class="narrow">
+    <div class="article-hero">
+      <span class="cat">年代別比較</span>
+      <h1>28歳と34歳では、使える窓口が違う</h1>
+      <p class="meta">キャリくらべ編集部 ／ 最終更新 2026年12月11日 ／ 読了目安 約5分 ／ <span class="pr-tag">PR</span>本記事は広告を含みます</p>
+      <p class="lead">結論から書きます。この層に条件が合う掲載サービスは「キャリアチケット転職」（24〜34歳・大卒以上・首都圏在住）だけです。35歳以上の方は、うちの掲載だけでは足りません。年代ごとに切り分けます。</p>
+    </div>
+    <nav class="toc" aria-label="目次">
+      <h2>目次</h2>
+      <ol>
+        <li><a href="#age-1">なぜ年代で窓口が変わるのか</a></li>
+        <li><a href="#age-2">年代ごとの事情</a></li>
+        <li><a href="#age-3">対象条件の一覧</a></li>
+        <li><a href="#age-4">年代を問わず、用意しておくもの</a></li>
+      </ol>
+    </nav>
+    <div class="prose">
+      <h2 id="age-1">なぜ年代で窓口が変わるのか</h2>
+      <p>企業が見ているのは「即戦力としての経験」と「伸びしろ」のバランスです。20代前半は伸びしろ。20代後半から30代前半は、プロジェクトの規模、役割、専門性といった実績の中身が問われます。</p>
+      <p>サービス側も層を絞って求人の質を保とうとします。だから対象年代が区切られている。条件に合う窓口を選ぶことは、手続きの話ではありません。自分の層の求人と出会える確率の話です。</p>
+
+      <h2 id="age-2">年代ごとの事情</h2>
+
+      <h3>20代前半（第二新卒・既卒層）</h3>
+      <p>UZUZ第二新卒は18〜29歳の第二新卒・既卒・フリーター層が対象です。この年代の入口は、こちらです。</p>
+      <p>キャリアチケット転職は24歳以上が対象です。23歳で先に登録しても、話は始まりません。</p>
+
+      <h3>20代後半（経験3年目以降）</h3>
+      <p>一通りの開発経験が積み上がり、「次は年収か環境か」と考え始める時期です。経験者として扱われ、伸びしろもまだ評価される。幅の広い年代です。</p>
+      <p>キャリアチケット転職の対象は24〜34歳・大卒以上・首都圏在住。この層の中心です。ただし3つとも満たす必要があります。首都圏以外で転居の予定がない人、大卒でない人は条件に合いません。曖昧なまま登録しないでください。</p>
+
+      <div class="example">
+        <div class="ex-label">仮の例（実在の人物ではありません）</div>
+        <p>28歳、エンジニア経験5年、年収480万円、都内在住、大卒。残業が月40時間を超える月が続き、学ぶ時間が取れないのが不満。</p>
+        <p>この場合、キャリアチケット転職の対象条件には合います。ただし登録前に決めておくべきは「年収と残業、どちらを優先するか」です。年収600万円を狙う求人は、責任範囲が広がる分、働き方の改善と両立しないこともあります。優先順位を1つに絞ってから相談する方が、求人の絞り込みがぶれません。</p>
+      </div>
+
+      <h3>30代前半（専門性と役割が問われる時期）</h3>
+      <p>30代に入ると、技術力に加えてチームでの役割、上流工程への関与が見られます。年収も400〜550万円から600万円以上を狙う層が増えます。</p>
+      <p>対象は34歳まで。32歳と34歳では余裕が違います。登録は転職決定ではありません。情報収集の段階だと、担当者に正直に伝えて構いません。</p>
+
+      <h3>35歳以上</h3>
+      <p>掲載サービスの対象条件からは外れます。キャリアチケット転職は34歳まで、UZUZ第二新卒は29歳までです。</p>
+      <p>この年代の武器はマネジメント経験や専門性です。対象範囲の広いサービスも含めて比較する方が現実的です。このガイドのチェックでも「対象外」と出し、ボタンは出しません。</p>
+
+      <h3>学生（2027年卒・2028年卒）</h3>
+      <p>就職エージェントneoは2027年卒・2028年卒の学生向けです。社会人が登録しても対象外です。</p>
+
+
+      <h2 id="age-3">対象条件の一覧</h2>
+      <table class="compare-table">
+        <thead><tr><th>サービス</th><th>対象条件</th><th>向いている人</th><th>向いていない人</th></tr></thead>
+        <tbody>
+          <tr>
+            <th>キャリアチケット転職</th>
+            <td data-label="対象条件">24〜34歳・大卒以上・首都圏在住</td>
+            <td data-label="向いている人">経験を積んだ20代後半〜30代前半で、首都圏での転職を考える人</td>
+            <td data-label="向いていない人">35歳以上、首都圏以外で転居予定がない人、大卒でない人</td>
+          </tr>
+          <tr>
+            <th>UZUZ第二新卒</th>
+            <td data-label="対象条件">18〜29歳・第二新卒／既卒／フリーター層</td>
+            <td data-label="向いている人">社会人経験が浅く、基本から相談しながら進めたい人</td>
+            <td data-label="向いていない人">経験3年以上の現職エンジニア（経験者向けの方が求人の幅が合う可能性）</td>
+          </tr>
+          <tr>
+            <th>就職エージェントneo</th>
+            <td data-label="対象条件">2027年卒・2028年卒の学生</td>
+            <td data-label="向いている人">新卒就職を控えた学生</td>
+            <td data-label="向いていない人">社会人全般</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="note">対象条件は広告主・ASPの提示情報をもとに記載しています（2026年12月時点）。変更される場合があるため、登録前に各サービスの公式サイトで最新の条件を確認してください。</p>
+
+      <h2 id="age-4">年代を問わず、用意しておくもの</h2>
+      <ul>
+        <li><strong>職務経歴のメモ：</strong>プロジェクトごとに期間、規模、技術、役割、成果。成果は数字で（処理時間を◯%短縮、担当範囲◯人月）</li>
+        <li><strong>転職理由：</strong>不満の列挙ではなく「次に何をしたいか」の形で言えるようにしておく</li>
+        <li><strong>条件の優先順位：</strong>年収・勤務地・勤務形態・技術領域のうち、譲れないものを1つ決めておく</li>
+      </ul>
+      <p>これがあるかないかで、初回相談の具体性が変わります。10分で構いません。</p>
+
+    </div>
+    <div class="cta-band">
+      <div><h2>次は、目的の順番の話</h2><p>年代で窓口が決まったら、年収か残業か技術か。順番を決めてから相談した方が、話がぶれません。</p></div>
+      <a class="btn btn-accent" href="#/article-purpose">目的の記事を読む</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== ARTICLE: PURPOSE ===================== -->
+<div class="view" id="view-article-purpose">
+  <div class="narrow">
+    <div class="article-hero">
+      <span class="cat">目的別比較</span>
+      <h1>年収か、残業か、技術か。先に決めるのは順番</h1>
+      <p class="meta">キャリくらべ編集部 ／ 最終更新 2026年12月11日 ／ 読了目安 約5分 ／ <span class="pr-tag">PR</span>本記事は広告を含みます</p>
+      <p class="lead">年収を上げたい人と、残業を減らしたい人では、担当者に渡す数字が違います。目的ごとに、登録前に決めておくことと、初回に聞くことを書きます。自分に合う相談先があるかどうかは、チェックで見られます。</p>
+    </div>
+    <nav class="toc" aria-label="目次">
+      <h2>目次</h2>
+      <ol>
+        <li><a href="#purpose-1">順番が決まっていないと、求人も選べない</a></li>
+        <li><a href="#purpose-2">目的ごとに、決めておくこと</a></li>
+        <li><a href="#purpose-3">初回相談で聞くこと</a></li>
+        <li><a href="#purpose-4">目的と年代で見る候補</a></li>
+      </ol>
+    </nav>
+    <div class="prose">
+      <h2 id="purpose-1">順番が決まっていないと、求人も選べない</h2>
+      <p>求人票には年収、勤務地、技術、残業の目安が並びます。順番が決まっていないと、どれも「なんとなく良さそう」で判断することになり、選考が進んでから「やっぱり違う」となります。</p>
+      <p>担当者は魔法使いではありません。渡す条件の質が、返ってくる求人の質を決めます。</p>
+
+      <h2 id="purpose-2">目的ごとに、決めておくこと</h2>
+
+      <h3>年収を上げたい</h3>
+      <p>現年収400〜550万円の層が600万円以上を狙う場合、見られるのは経験年数そのものより、担当範囲の広さと専門性の深さです。</p>
+      <p>480万円から600万円は+25%。同じ仕事の延長では届きにくい幅です。上流工程、チームリード、専門領域。役割の拡大とセットで考えてください。プロジェクトの規模、役割、成果を数字で示せれば、年収交渉の材料になります。</p>
+      <ul>
+        <li>希望年収の下限（これを下回るなら転職しない）と、理想の水準を分けて持っておく</li>
+        <li>年収以外の条件（勤務地・勤務形態）で譲れる範囲を決めておく</li>
+        <li>今の評価と昇給への不満は、理由まで言えるようにしておく</li>
+      </ul>
+
+      <h3>残業を減らしたい</h3>
+      <p>求人票の「残業時間の目安」だけでは実態は分かりません。リモート可否、フレックス、チームの人数。担当者経由で実態を聞けるかどうかが効きます。</p>
+      <ul>
+        <li>現在の残業時間を数字で把握し、許容できる上限も数字で決めておく（例：今は月40時間、上限は月20時間）</li>
+        <li>リモート勤務が「必須」か「希望」かを区別しておく。必須にすると候補は一気に絞られます</li>
+        <li>通勤時間の上限など、生活側の条件も決めておく</li>
+      </ul>
+
+      <h3>技術が古くならない場所へ移りたい</h3>
+      <p>「今の専門性を深める」のか「新しい領域へ移る」のかで、狙う求人が変わります。後者は年収が一時的に下がることもあります。許容できるか、先に決めてください。</p>
+      <ul>
+        <li>学びたい技術・領域と、その理由を説明できるようにしておく</li>
+        <li>業務外での学習や個人開発など、意欲を示す材料を用意しておく</li>
+        <li>年収や役職が一時的に下がる可能性への許容度を決めておく（下限を数字で）</li>
+      </ul>
+
+      <h3>まだ決めていない。相場だけ知りたい</h3>
+      <p>転職を決めていなくても、相場を知るために登録する手はあります。「転職時期は未定」と正直に伝え、どこまで相談できるか聞いてください。</p>
+      <p>ただし対象条件に合わない窓口では、情報収集すら始まりません。条件が先です。</p>
+
+
+      <h2 id="purpose-3">初回相談で聞くこと</h2>
+      <p>書類添削や面接対策の範囲はサービスごとに違います。ここでは断定せず、聞くこととして置きます。</p>
+      <ol>
+        <li>自分の経験・希望条件に合う求人は、どの程度の件数がありそうか</li>
+        <li>希望年収は現実的な水準か。根拠となる求人例はあるか</li>
+        <li>残業時間や勤務形態など、求人票にない情報は確認してもらえるか</li>
+        <li>書類添削や面接対策は、どの範囲まで対応してもらえるか</li>
+        <li>転職時期が未定の場合、どのようなペースで進めることになるか</li>
+      </ol>
+      <p>回答が具体的か、希望を丁寧に聞くか。相性はそこで見えます。合わなければ担当変更を相談して構いません。</p>
+
+      <h2 id="purpose-4">目的と年代で見る候補</h2>
+      <table class="compare-table">
+        <thead><tr><th>あなたの状況</th><th>候補になりやすいサービス</th><th>理由</th></tr></thead>
+        <tbody>
+          <tr>
+            <th>24〜34歳・大卒・首都圏在住で年収アップを狙う</th>
+            <td data-label="候補">キャリアチケット転職</td>
+            <td data-label="理由">対象条件（24〜34歳・大卒以上・首都圏在住）に合致する層が中心</td>
+          </tr>
+          <tr>
+            <th>第二新卒・既卒で基本から相談したい</th>
+            <td data-label="候補">UZUZ第二新卒</td>
+            <td data-label="理由">18〜29歳の第二新卒・既卒・フリーター層が対象</td>
+          </tr>
+          <tr>
+            <th>2027年卒・2028年卒の学生</th>
+            <td data-label="候補">就職エージェントneo</td>
+            <td data-label="理由">新卒学生を対象としたサービス</td>
+          </tr>
+          <tr>
+            <th>35歳以上、または首都圏以外で転居予定なし</th>
+            <td data-label="候補">掲載サービスでは条件に合いにくい</td>
+            <td data-label="理由">対象範囲の広いサービスも含めた比較が現実的です</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>これは対象条件だけの目安です。実際は経験と希望で変わります。チェックでは「合う／要確認／対象外」と理由を出します。</p>
+
+    </div>
+    <div class="cta-band">
+      <div><h2>年代の話も、あわせてどうぞ</h2><p>28歳と34歳では使える窓口が違います。条件の切り分けを書きました。</p></div>
+      <a class="btn btn-accent" href="#/article-age">年代の記事を読む</a>
+    </div>
+  </div>
+</div>
+
+
+<!-- ===================== ARTICLE: REGRET ===================== -->
+<div class="view" id="view-article-regret">
+  <div class="narrow">
+    <div class="article-hero">
+      <span class="cat">失敗回避</span>
+      <h1>年収は上がったのに、辞めたくなった人たち</h1>
+      <p class="meta">キャリくらべ編集部 ／ 最終更新 2026年12月11日 ／ 読了目安 約7分 ／ <span class="pr-tag">PR</span>本記事は広告を含みます</p>
+      <p class="lead">後悔の核は年収単体ではありません。業務内容、技術環境、評価、社風。入る前のイメージと実態のずれです。公開調査と公開投稿を出典ごと並べ、どこで後悔が生まれるのかを見ます。運営者の体験談は使いません。持っていないからです。</p>
+    </div>
+    <nav class="toc" aria-label="目次">
+      <h2>目次</h2>
+      <ol>
+        <li><a href="#regret-1">後悔59.7%の内訳</a></li>
+        <li><a href="#regret-2">SES・客先常駐で詰まるパターン</a></li>
+        <li><a href="#regret-3">自社開発へ移ってからのギャップ</a></li>
+        <li><a href="#regret-4">年収相場は「定義」で大きく変わる</a></li>
+        <li><a href="#regret-5">エージェントへの不満の核と、使い方</a></li>
+        <li><a href="#regret-6">承諾する前に、確認すること</a></li>
+      </ol>
+    </nav>
+    <div class="prose">
+      <h2 id="regret-1">後悔59.7%の内訳</h2>
+      <p>識学の調査（2022年、過去3年以内に転職した1,000名・自己申告アンケート）では、59.7%が転職で後悔・失敗を感じたと回答しています。理由の上位は「給与が思ったより低かった」34.7%、「組織風土」22.8%、「役職・業務内容」19.9%。「やりがいのある仕事」「成長できる環境」といううたい文句と実態の乖離も後悔要因として挙がっています。</p>
+      <p>マイナビの転職動向調査（2025年転職者1,446名）でも、転職理由の1位は「給与が低かった」23.2%。52.6%が前職でキャリアの停滞感を感じていました。停滞感から焦って動くこと自体は悪くありません。ただ、焦りは「軸のない転職」を生みます。年収は上がったのに仕事内容が合わない、という後悔はその典型です。</p>
+      <p class="note">出典：<a href="https://prtimes.jp/main/html/rd/p/000000076.000029010.html" target="_blank" rel="noopener">識学調査（PR TIMES）</a>／<a href="https://career-research.mynavi.jp/reserch/20260323_108572/" target="_blank" rel="noopener">マイナビキャリアリサーチ</a>。いずれも自己申告アンケートであり、全転職者の実態をそのまま表すものではありません。</p>
+
+      <h2 id="regret-2">SES・客先常駐で詰まるパターン</h2>
+      <div class="voice-quote">
+        <p>配属先ではExcel管理とテスト消化が中心で、コードを書くのは先と言われた。客先では外部の人間として扱われ、現場を転々としてスキルが体系化しない感覚があった。</p>
+        <cite>— 公開投稿（note）の要約。28歳で営業からSESへ移った個人の感想・自己申告であり、1事例です。アフィリエイト導線を含む投稿のため、その後の成功談部分は割り引いて読む必要があります。<a href="https://note.com/zetubou_kun/n/n956f4ab6ba32" target="_blank" rel="noopener">出典</a></cite>
+      </div>
+      <p>この1事例を一般化はできません。ただ、「単価が見えない」「還元率が不明」「評価基準が分からない」「テスト・運用保守ばかりでコードを書けない」という不満の言葉は、SESを扱う公開情報で繰り返し登場します。高還元SESをうたう企業側のコラムでも、従来型SESは単価非公開・評価不透明が課題だと書かれています（企業発信のため、割り引いて読む必要があります）。</p>
+      <p>還元率の相場として「50〜70%」といった数字が語られることがありますが、公的統計で裏付けられたものではありません。このサイトでは相場として断定しません。代わりに、面談で確認すべきことを置きます。</p>
+      <ul>
+        <li>自分の単価は開示されるか。還元率と、その計算方法は</li>
+        <li>単価が上がったとき、給与へどう反映されるか。昇給の条件は何か</li>
+        <li>開発案件の比率はどれくらいか。テスト・運用保守に固定される可能性は</li>
+      </ul>
+      <p>答えが曖昧なら、単価開示をしている企業や、自社開発・社内SEと比較する材料になります。パーソル総合研究所の調査（2020年実施、ITエンジニア1,600名）で「技術・スキルがいつまで通用するか」が不安の上位（46.5%）だったのは、こうした環境に置かれた人の実感と重なります。</p>
+      <p class="note">出典：<a href="https://nexttechnology.jp/blog/高還元sesとは｜還元率・評価制度が透明な優良sesの/" target="_blank" rel="noopener">NEXT TECHNOLOGY（SES企業発信）</a>／<a href="https://www.itmedia.co.jp/business/spv/2102/26/news156.html" target="_blank" rel="noopener">パーソル総合研究所調査（ITmedia）</a>。後者は2020年実施とやや古い調査です。</p>
+
+      <h2 id="regret-3">自社開発へ移ってからのギャップ</h2>
+      <p>自社開発は万能解ではありません。公開コラムで典型例として挙がるのは、次のようなギャップです。</p>
+      <ul>
+        <li>調整・管理の経験は、実装力ほど評価されず、年収が下がる場合がある</li>
+        <li>少人数ゆえに即戦力・主体性・広い業務範囲を求められる</li>
+        <li>1プロダクトに固定され、技術の幅がかえって狭まる</li>
+        <li>求人票の技術スタックは「使用実績」で、日常使うのは古いフレームワークだった</li>
+        <li>SE採用のはずが、運用保守・サポート中心だった</li>
+      </ul>
+      <p>回避策は、面接で実態を聞くことです。日常使う言語とフレームワークのバージョン、コードレビューの有無、テスト文化、リモートの頻度、チーム人数、最初の3か月の担当業務、前任者の退職理由。ここまで聞いて初めて「技術環境が合うか」が判断できます。</p>
+      <p class="note">出典：<a href="https://axxis.co.jp/magazine/59685" target="_blank" rel="noopener">axxis magazine</a>／<a href="https://tech-go.jp/it-engineer/system-engineer/jobchange-failure" target="_blank" rel="noopener">TechGo転職コラム</a>。いずれも転職関連メディアのコラムであり、統計ではありません。</p>
+
+
+      <h2 id="regret-4">年収相場は「定義」で大きく変わる</h2>
+      <p>「エンジニアの平均年収」は、母集団と定義で大きく変わります。混ぜて読むと判断を誤ります。</p>
+      <table class="compare-table">
+        <thead><tr><th>系統</th><th>数字</th><th>読み方</th></tr></thead>
+        <tbody>
+          <tr>
+            <th>doda登録者ベース</th>
+            <td data-label="数字">ITエンジニア全体469万円、20代398万円、30代519万円（平均年収ランキング2025年版）</td>
+            <td data-label="読み方">転職意欲のある登録者約60万人の平均。全国平均ではない。版により数値が変わるため、最新版と更新日を確認すること</td>
+          </tr>
+          <tr>
+            <th>公的統計の年収換算</th>
+            <td data-label="数字">ソフトウェア作成者 25〜29歳 約485万円、30〜34歳 約560万円</td>
+            <td data-label="読み方">厚生労働省「賃金構造基本統計調査」からの推計換算（二次集計）。残業代を含む月給ベースのため高く出やすい</td>
+          </tr>
+          <tr>
+            <th>転職による変化</th>
+            <td data-label="数字">ITエンジニア転職経験者964名で約64%がアップ、約27%横ばい、9%ダウン</td>
+            <td data-label="読み方">自己申告アンケート。「上がった人だけの平均アップ額」と「全員の平均」は別物</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>実態に近い読み方は、「20代後半〜30代前半の目安は、職種により400万円台前半〜500万円台半ば、上流・コンサル系はそれ以上」という幅で捉えることです。単一の「相場○万円」を断定する情報には注意してください。</p>
+      <p>年収交渉で損をするパターンとして、提示をそのまま受け入れる、根拠なく「もう少し上げて」と言う、市場価値を把握していない、面接中の希望と内定後の交渉を混同する、が挙げられています（個人発信のノウハウ記事）。回避策は、現年収・実績・市場相場・希望レンジをセットにして、内定後に条件調整として伝えること。そして「年収450万円〜」に固定残業代が含まれていないか、オファーと労働条件通知書を並べて書面で確認することです。</p>
+      <p class="note">出典：doda「平均年収ランキング2025年版」（プラットフォーム公表値）／厚生労働省調査の二次集計<a href="https://markgate.co.jp/media/engineer-salary-by-age/" target="_blank" rel="noopener">MarkGate</a>（原典確認が望ましい推計）／<a href="https://news.jorudan.co.jp/docs/news/detail.cgi?newsid=PT000014A000064254" target="_blank" rel="noopener">ITエンジニア転職経験者アンケート</a>／<a href="https://note.com/light_coyote380/n/neb7d9502e6cb" target="_blank" rel="noopener">年収交渉のノウハウ記事（note・個人発信）</a></p>
+
+      <h2 id="regret-5">エージェントへの不満の核と、使い方</h2>
+      <p>転職エージェント利用者148名の調査（2025年9月）では、担当者との相性が「良かった」系は約6割、担当変更をした人は約1割。不満の上位は「希望と合わない求人」16.9%と「連絡がしつこい」11.5%でした。つまり大半は問題なく、不満の核は求人のミスマッチと連絡頻度です。</p>
+      <p>掲載サービスについても、口コミのまとめで見られる傾向を正直に置きます。口コミまとめサイトの多くはPR・アフィリエイトを含む可能性があり、独自アンケートは数十名規模の自己申告です。順位付けの根拠には使わず、「傾向」として読んでください。</p>
+      <ul>
+        <li><strong>キャリアチケット転職：</strong>書類添削・模擬面接が手厚い、マンツーマン相談という声がある一方、電話連絡が多い、担当者によるムラ、希望と違う求人、地方求人の少なさという声も見られます。IT特化ではないため、IT専門求人を網羅したい人は特化型との併用が現実的です。新卒向け「キャリアチケット就職」とは別サービスです</li>
+        <li><strong>UZUZ第二新卒：</strong>求職者目線で時間をかけた面接対策という声がある一方、紹介求人がIT・SES・営業・派遣に偏るという指摘が口コミ分類で目立ちます。IT以外を広く見たい人には向きません</li>
+      </ul>
+      <p>複数の口コミのまとめで一致するのは、初回面談で連絡手段と頻度（平日19時以降、LINEのみ、など）と譲れない条件を先に伝えること。合わない求人は理由を付けて断ること。担当が合わなければ変更や併用を遠慮しないこと。1社に絞る必要もありません。</p>
+      <p class="note">出典：<a href="https://prtimes.jp/main/html/rd/p/000000150.000047389.html" target="_blank" rel="noopener">担当者相性調査（PR TIMES）</a>／<a href="https://note.com/kyari_mon/n/n5ed24779dbcb" target="_blank" rel="noopener">キャリアチケット転職の口コミまとめ（PR含むnote）</a>／<a href="https://career-tensei.com/uzuz_hyoban/" target="_blank" rel="noopener">UZUZの口コミ分類</a>。いずれも小規模・自己申告を含むため断定には使えません。</p>
+
+      <h2 id="regret-6">承諾する前に、確認すること</h2>
+      <ol>
+        <li>譲れない条件を3つまでに絞り、順番を決めたか</li>
+        <li>年収の内訳（固定給・固定残業時間・賞与実績・試用期間の給与・昇給幅）を書面で確認したか</li>
+        <li>技術環境の実態（日常使う技術とバージョン、レビュー文化、リモート頻度、最初の3か月の業務）を聞いたか</li>
+        <li>SESなら単価・還元・評価基準の開示を確認したか</li>
+        <li>エージェントに連絡手段・頻度とNG条件を最初に伝えたか</li>
+        <li>希望年収の根拠（市場相場の幅＋自分の実績）を用意したか</li>
+      </ol>
+      <p>ここまで見てから承諾するかどうかで、後悔の確率は変わります。自分に合う相談先があるかは、チェックで見られます。</p>
+
+    </div>
+    <div class="cta-band">
+      <div><h2>自分の進め方を、6問で確認できます</h2><p>合う相談先がなければ、そう出します。</p></div>
+      <a class="btn btn-accent" href="#/diagnosis">チェックを始める（6問・約1分）</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== ABOUT / POLICY ===================== -->
+<div class="view" id="view-about">
+  <div class="narrow">
+    <div class="page-hero">
+      <h1>編集部について</h1>
+      <p>運営方針、広告、個人情報の取り扱い。都合の悪いことも含めて書きます。</p>
+    </div>
+    <div class="prose">
+      <h2>運営者情報</h2>
+      <table class="info-table">
+        <tr><th>サイト名</th><td>キャリくらべ</td></tr>
+        <tr><th>運営者</th><td>キャリくらべ編集部</td></tr>
+        <tr><th>サイトの目的</th><td>20代後半〜30代前半のITエンジニアを中心に、転職の進め方と判断基準を伝え、読者が納得して進め方や相談先を選べるようにすること</td></tr>
+        <tr><th>お問い合わせ</th><td>問い合わせ窓口は未設置です。設置したら、ここに連絡先を掲載します。現時点では受け付けていません。</td></tr>
+      </table>
+
+      <h3>編集方針</h3>
+      <ul>
+        <li><strong>提携できたサービスだけを載せます。</strong>提携していないサービスを並べた「ランキング」は作りません。掲載が3つだけなのは、そのためです。</li>
+        <li><strong>合わない人には合わないと書きます。</strong>対象条件に合わない場合、チェックではボタンを表示しません。</li>
+        <li><strong>確認できていないことは断定しません。</strong>サポート内容の詳細など、公式に確認できていない事項は「担当者に確認すべきこと」として提示します。</li>
+        <li><strong>体験談は創作しません。</strong>記事内の事例は「仮の例」として明示し、公開調査・公開投稿を使う場合は出典・母集団・自己申告かどうかを併記します。口コミのまとめはPRを含む可能性があるため、順位付けの根拠には使いません。</li>
+      </ul>
+
+      <h3>コンテンツ制作について（AI利用の開示）</h3>
+      <p>本サイトの記事は、構成案の作成や文章の下書きにAI（生成AI）を活用して制作しています。公開前には運営者が内容を確認し、対象条件などの事実関係に誤りがないか、誇大な表現や根拠のない断定が含まれていないかをチェックする運用としています。</p>
+      <p>掲載情報は公開時点のものであり、各サービスの対象条件・内容は変更される場合があります。対象条件は広告主・ASPの提示情報をもとに記載しています。最新の情報は各サービスの公式サイトでご確認ください。</p>
+
+      <h3>調べた方法と訂正方針</h3>
+      <ul>
+        <li>対象条件は、広告主・ASPの提示情報で確認し、確認日をページに書きます（直近の確認日：2026年12月11日）。</li>
+        <li>数字は公開調査から引用し、調査主体・実施年・母集団・自己申告かどうかを併記します。二次集計や口コミまとめは、その旨を書いたうえで傾向として扱います。</li>
+        <li>誤りや条件の変更が分かったら、該当箇所を直し、更新履歴に残します。</li>
+      </ul>
+      <h3>更新履歴</h3>
+      <ul>
+        <li>2026年12月11日：掲載3件の対象条件を確認。ガイド記事3本と進め方チェック（6問）を公開。</li>
+      </ul>
+
+      <h2>広告表記（PR表記）</h2>
+      <p>本サイトは広告を含みます。記事内およびチェック結果に掲載するリンクは広告であり、リンク先で登録された場合、運営者に報酬が発生することがあります。掲載順位は報酬額では決めていません。</p>
+      <ul>
+        <li>広告リンクの近くには「PR」表記を付け、広告であることが分かるようにしています。</li>
+        <li>掲載サービスの選定は、提携が承認されていること、対象条件が明確であること、想定読者との接点があることを基準に行っています。</li>
+        <li>チェックの結果順位は、対象条件と回答内容の適合に基づいて算出しており、報酬の金額や広告主の意向で順位を操作することはありません。</li>
+        <li>本サイトは職業紹介事業者ではありません。求人の紹介やあっせんは行わず、情報提供とガイドのみを行います。</li>
+        <li>転職の成否や年収の向上を保証するものではありません。</li>
+      </ul>
+
+      <h2>プライバシーポリシー</h2>
+      <h3>チェック機能における情報の取り扱い</h3>
+      <p>チェックへの回答は、お使いのブラウザ内でのみ処理されます。回答内容がサーバーへ送信されることはなく、本サイトが回答を保存することもありません。</p>
+      <h3>広告リンクについて</h3>
+      <p>広告リンクをクリックして外部サイトへ移動した先では、広告主・ASPがCookie等を用いて成果計測を行う場合があります。外部サイトにおける個人情報の取り扱いは、各サイトのプライバシーポリシーをご確認ください。</p>
+      <h3>アクセス解析について</h3>
+      <p>アクセス解析ツールを導入する場合は、利用するツールと収集する情報の範囲を本ページに追記します。</p>
+      <h3>免責事項</h3>
+      <p>本サイトの情報は、読者の判断材料の提供を目的としたものであり、正確性・完全性を保証するものではありません。本サイトの情報を利用したことにより生じた損害について、運営者は責任を負いかねます。登録・契約等の判断は、各サービスの公式情報を確認のうえ、ご自身の責任で行ってください。</p>
+      <p style="color:var(--sub);font-size:.88rem">制定日：2026年12月11日</p>
+    </div>
+    <div class="cta-band">
+      <div><h2>自分の進め方を、6問で確認できます</h2><p>回答はブラウザの中だけ。約1分です。</p></div>
+      <a class="btn btn-accent" href="#/diagnosis">チェックを始める（6問・約1分）</a>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="site">
+  <div class="wrap footer-in">
+    <div>
+      <span class="brand-name">キャリくらべ<span class="dot">.</span></span>
+      <p>20代後半〜30代前半のITエンジニア向けの転職ガイドです。悩み、進め方、判断基準をまとめています。</p>
+      <p><span class="pr-tag">PR</span>本サイトは広告を含みます。リンク先で登録された場合、運営者に報酬が発生することがあります。掲載順位は報酬額では決めていません。</p>
+    </div>
+    <div>
+      <h3>ガイド</h3>
+      <ul>
+        <li><a href="#/diagnosis">進め方チェック（6問・約1分）</a></li>
+        <li><a href="#/articles">ガイド記事</a></li>
+        <li><a href="#/article-regret">年収は上がったのに、辞めたくなった人たち</a></li>
+        <li><a href="#/article-age">28歳と34歳では、使える窓口が違う</a></li>
+        <li><a href="#/article-purpose">年収か、残業か、技術か</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>サイト情報</h3>
+      <ul>
+        <li><a href="#/about">運営者情報・編集方針</a></li>
+        <li><a href="#/about">プライバシーポリシー</a></li>
+        <li><a href="#/about">広告表記（PR表記）</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright"><div class="wrap copyright-in"><span>© 2026 キャリくらべ編集部</span><span>最終更新：2026年12月11日</span></div></div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* ============================================================
+   アフィリエイトリンク設定
+   A8.net で広告リンクを発行したら、下記 "#" を発行されたURLに
+   差し替えるだけで、サイト内の全申込みボタンに反映されます。
+   ============================================================ */
+var AFFILIATE_LINKS = {
+  careerTicket: "#",  /* キャリアチケット転職（レバレジーズ） */
+  uzuz: "#",          /* UZUZ第二新卒 */
+  neo: "#"            /* 就職エージェントneo */
+};
+
+var SERVICES = [
+  {
+    id: "careerTicket",
+    name: "キャリアチケット転職",
+    operator: "運営：レバレジーズ株式会社",
+    badge: "本命層に合うのは、実質この1件",
+    badgeMain: true,
+    target: "24〜34歳・大卒以上・首都圏在住",
+    fit: "経験3年目以降の20代後半〜30代前半で、首都圏での転職を考えている人",
+    notFit: "35歳以上、首都圏以外で転居予定がない人、大卒でない人。条件は3つとも満たす必要があります。",
+    point: "書類添削と模擬面接は手厚いという声がある一方、電話が多い、担当者でムラがあるという指摘もあります（口コミのまとめの傾向）。IT特化ではないので、特化型との併用も現実的です。"
+  },
+  {
+    id: "uzuz",
+    name: "UZUZ第二新卒",
+    operator: "第二新卒・既卒層向け転職支援サービス",
+    badge: "第二新卒向け",
+    badgeMain: false,
+    target: "18〜29歳・第二新卒／既卒／フリーター層",
+    fit: "社会人経験が浅く、書類や面接の基本から相談しながら進めたい人",
+    notFit: "30歳以上。経験3年以上の現職エンジニアも、経験者向けサービスの方が求人の幅が合う可能性があります。",
+    point: "紹介求人がIT・SES・営業・派遣に偏るという指摘が目立ちます（口コミ分類の二次集計。傾向として読んでください）。"
+  },
+  {
+    id: "neo",
+    name: "就職エージェントneo",
+    operator: "学生向け就職支援サービス",
+    badge: "学生向け",
+    badgeMain: false,
+    target: "2027年卒・2028年卒の学生",
+    fit: "新卒就職を控えた学生",
+    notFit: "社会人全般。転職目的では対象外です。",
+    point: "学生向けです。社会人の転職とは対象が違います。"
+  }
+];
+
+function serviceById(id){
+  for (var i = 0; i < SERVICES.length; i++) if (SERVICES[i].id === id) return SERVICES[i];
+  return null;
+}
+
+/* ---------- 申込みボタン（プレースホルダー対応） ---------- */
+function applyButtonHTML(svc, label, outline){
+  var url = AFFILIATE_LINKS[svc.id] || "#";
+  var isPlaceholder = (url === "#");
+  var text = (label || (svc.name + "の公式サイトを見る")) + (isPlaceholder ? "（リンク準備中）" : "");
+  return '<a class="btn ' + (outline ? "btn-outline" : "btn-accent") + ' apply-btn" href="' + url + '"'
+    + (isPlaceholder ? ' data-placeholder="1" aria-label="' + svc.name + 'の公式サイトへのリンク（準備中）"' : ' target="_blank" rel="nofollow sponsored noopener"')
+    + '><span class="pr-tag">PR</span>' + text + '</a>';
+}
+function applyNoteHTML(svc){
+  var isPlaceholder = ((AFFILIATE_LINKS[svc.id] || "#") === "#");
+  return isPlaceholder
+    ? "公式サイトへのリンクは準備中です。"
+    : "リンク先は公式サイトです。";
+}
+
+var toastTimer = null;
+function showToast(msg){
+  var t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 3600);
+}
+
+document.addEventListener("click", function(e){
+  var a = e.target.closest ? e.target.closest("a[data-placeholder]") : null;
+  if (a){
+    e.preventDefault();
+    showToast("公式サイトへのリンクは現在準備中です。");
+  }
+});
+
+/* ---------- トップの掲載サービス表 ---------- */
+(function renderServiceRows(){
+  var host = document.getElementById("service-rows");
+  if (!host) return;
+  var rows = SERVICES.map(function(svc){
+    return "<tr><th>" + svc.name + '<br><span style="font-weight:400;color:var(--sub);font-size:.82rem">' + svc.operator + "</span></th>"
+      + '<td data-label="対象">' + svc.target + "</td>"
+      + '<td data-label="向いている人">' + svc.fit + "</td></tr>";
+  }).join("");
+  host.innerHTML = '<table class="plain"><thead><tr><th style="width:28%">相談先</th><th style="width:28%">対象</th><th>向いている人</th></tr></thead><tbody>'
+    + rows + "</tbody></table>";
+    + rows + "</tbody></table>";
+})();
+
+/* ============================================================
+
+   診断ツール（6問・全問が判定または助言に使われます）
+   ============================================================ */
+var QUESTIONS = [
+  {
+    key: "age", title: "あなたの年代を教えてください", sub: "対象年代が決まっています。最初のふるいです。",
+    options: [
+      { value: "18-23", label: "18〜23歳" },
+      { value: "24-29", label: "24〜29歳" },
+      { value: "30-34", label: "30〜34歳" },
+      { value: "35+", label: "35歳以上" }
+    ]
+  },
+  {
+    key: "status", title: "今の状況に近いのは？", sub: "対象条件の判定に使います。",
+    options: [
+      { value: "engineer", label: "正社員エンジニアとして働いている" },
+      { value: "second", label: "第二新卒・既卒・フリーター", small: "社会人経験が浅い／ブランクがある" },
+      { value: "student", label: "学生（2027年卒・2028年卒）" },
+      { value: "other", label: "その他（他職種で働いている等）" }
+    ]
+  },
+  {
+    key: "exp", title: "エンジニアとしての経験年数は？", sub: "未経験なら「未経験〜1年未満」を。結果の助言に使います。",
+    options: [
+      { value: "0-1", label: "未経験〜1年未満" },
+      { value: "1-3", label: "1〜3年未満" },
+      { value: "3-5", label: "3〜5年未満" },
+      { value: "5+", label: "5年以上" }
+    ]
+  },
+  {
+    key: "education", title: "最終学歴は？", sub: "対象条件に学歴が含まれるサービスがあります。",
+    options: [
+      { value: "university", label: "大卒以上" },
+      { value: "other-edu", label: "大卒以外", small: "専門学校・短大・高卒など" },
+      { value: "in-school", label: "在学中" }
+    ]
+  },
+  {
+    key: "area", title: "今住んでいるのは？", sub: "希望勤務地ではなく、今住んでいる場所です。",
+    options: [
+      { value: "capital", label: "首都圏（東京・神奈川・千葉・埼玉）" },
+      { value: "move", label: "首都圏以外だが、転居も検討できる" },
+      { value: "local", label: "首都圏以外で、地元で働きたい" },
+      { value: "undecided", label: "まだ決めていない" }
+    ]
+  },
+  {
+    key: "purpose", title: "いちばん変えたいのは？", sub: "順番の1位を選んでください。結果の助言が変わります。",
+    options: [
+      { value: "income", label: "年収を上げたい" },
+      { value: "workstyle", label: "残業・働き方を改善したい" },
+      { value: "skill", label: "スキルが陳腐化しない環境へ移りたい" },
+      { value: "info", label: "まだ決めていない。相場だけ知りたい" }
+    ]
+  }
+];
+
+var LABELS = {
+  age: { "18-23": "18〜23歳", "24-29": "24〜29歳", "30-34": "30〜34歳", "35+": "35歳以上" },
+  status: { engineer: "現職エンジニア", second: "第二新卒・既卒層", student: "学生（2027年卒・2028年卒）", other: "他職種等" },
+  exp: { "0-1": "エンジニア経験1年未満", "1-3": "エンジニア経験1〜3年", "3-5": "エンジニア経験3〜5年", "5+": "エンジニア経験5年以上" },
+  education: { university: "大卒以上", "other-edu": "大卒以外", "in-school": "在学中" },
+  area: { capital: "首都圏在住", move: "首都圏以外・転居検討可", local: "首都圏以外・地元希望", undecided: "居住地は未定" },
+  purpose: { income: "年収を上げたい", workstyle: "残業・働き方を改善したい", skill: "スキル環境を変えたい", info: "相場だけ知りたい" }
+};
+
+var diagState = { step: 0, answers: {}, done: false };
+var diagBox = document.getElementById("diag-box");
+
+function renderDiagnosis(){
+  if (diagState.done){ renderResult(); return; }
+  var q = QUESTIONS[diagState.step];
+  var pct = Math.round((diagState.step) / QUESTIONS.length * 100);
+  var opts = q.options.map(function(o){
+    var sel = diagState.answers[q.key] === o.value;
+    return '<button type="button" class="diag-opt' + (sel ? " selected" : "") + '" data-value="' + o.value + '" aria-pressed="' + sel + '">'
+      + '<span class="radio" aria-hidden="true"></span>'
+      + '<span>' + o.label + (o.small ? '<small>' + o.small + '</small>' : '') + '</span>'
+      + '</button>';
+  }).join("");
+
+  diagBox.innerHTML =
+    '<div class="diag-progress" role="progressbar" aria-valuenow="' + pct + '" aria-valuemin="0" aria-valuemax="100"><i style="width:' + pct + '%"></i></div>'
+    + '<div class="diag-meta"><span>質問 ' + (diagState.step + 1) + ' / ' + QUESTIONS.length + '</span><span>あと約' + Math.max(10, (QUESTIONS.length - diagState.step) * 9) + '秒</span></div>'
+    + '<h2 class="diag-q">' + q.title + '</h2>'
+    + '<p class="diag-qsub">' + q.sub + '</p>'
+    + '<div class="diag-opts">' + opts + '</div>'
+    + '<div class="diag-nav">'
+    + '<button type="button" class="btn btn-outline" id="diag-back"' + (diagState.step === 0 ? " disabled" : "") + '>← 戻る</button>'
+    + '<span class="hint">選択すると自動で次へ進みます</span>'
+    + '</div>';
+
+  diagBox.querySelectorAll(".diag-opt").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      diagState.answers[q.key] = btn.getAttribute("data-value");
+      btn.classList.add("selected");
+      setTimeout(function(){
+        if (diagState.step < QUESTIONS.length - 1){
+          diagState.step++;
+          renderDiagnosis();
+        } else {
+          diagState.done = true;
+          renderDiagnosis();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      }, 220);
+    });
+  });
+  var back = document.getElementById("diag-back");
+  if (back) back.addEventListener("click", function(){
+    if (diagState.step > 0){ diagState.step--; renderDiagnosis(); }
+  });
+}
+
+/* ---------- 判定（対象条件との適合のみで決まります） ---------- */
+function evaluate(a){
+  var results = SERVICES.map(function(s, i){
+    return { svc: s, order: i, verdict: "maybe", score: 0, reasons: [], cautions: [] };
+  });
+  function r(id){ for (var i = 0; i < results.length; i++) if (results[i].svc.id === id) return results[i]; }
+  var ct = r("careerTicket"), uz = r("uzuz"), neo = r("neo");
+  var ageLabel = LABELS.age[a.age];
+
+  /* キャリアチケット転職：24〜34歳・大卒以上・首都圏在住 */
+  (function(){
+    var hard = [];
+    if (a.status === "student") hard.push("社会人の転職を対象としたサービスのため、学生の方は対象外です。");
+    if (a.age === "18-23") hard.push("対象は24歳以上です。" + ageLabel + "の現時点では条件に合いません。");
+    if (a.age === "35+") hard.push("対象は34歳までです。" + ageLabel + "では条件に合いません。対象範囲の広いサービスとの比較が現実的です。");
+    if (a.education === "other-edu") hard.push("対象条件に「大卒以上」が含まれます。");
+    if (a.area === "local") hard.push("対象は首都圏在住の方です。地元での転職を希望する場合は条件に合いません。");
+    if (hard.length){
+      ct.verdict = "no"; ct.cautions = hard; return;
+    }
+    ct.reasons.push(ageLabel + "は対象年代（24〜34歳）の中です。");
+    if (a.education === "university") ct.reasons.push("大卒以上で、学歴の条件を満たします。");
+    if (a.area === "capital") ct.reasons.push("首都圏在住で、居住地の条件を満たします。");
+    if (a.status === "engineer" && (a.exp === "3-5" || a.exp === "5+"))
+      ct.reasons.push(LABELS.exp[a.exp] + "。経験者として相談しやすい層です。");
+    else if (a.status === "engineer")
+      ct.reasons.push("現職エンジニアとして、経験を活かした相談がしやすい層です。");
+    if (a.area === "move" || a.area === "undecided"){
+      ct.verdict = "maybe";
+      ct.cautions.push("対象条件は「首都圏在住」です。転居の時期や可否によって扱いが変わる可能性があるため、登録前に公式サイトで確認してください。");
+    } else if (a.status === "second"){
+      ct.verdict = "maybe";
+      ct.cautions.push("対象条件自体は満たしますが、経験者層が中心のサービスです。社会人経験が浅い場合、紹介できる求人の幅を先に確認してください。");
+    } else {
+      ct.verdict = "ok";
+    }
+    ct.score = ct.verdict === "ok" ? 30 : 15;
+  })();
+
+  /* UZUZ第二新卒：18〜29歳・第二新卒/既卒/フリーター層 */
+  (function(){
+    var hard = [];
+    if (a.status === "student") hard.push("第二新卒・既卒層が対象のため、在学中の方は対象外です。");
+    if (a.age === "30-34" || a.age === "35+") hard.push("対象は29歳までです。" + ageLabel + "では条件に合いません。");
+    if (hard.length){
+      uz.verdict = "no"; uz.cautions = hard; return;
+    }
+    uz.reasons.push(ageLabel + "は対象年代（18〜29歳）の中です。");
+    if (a.status === "second"){
+      uz.reasons.push("第二新卒・既卒・フリーター層が対象で、あなたの状況に合います。");
+      uz.verdict = "ok"; uz.score = 30;
+    } else if (a.status === "engineer" && (a.exp === "3-5" || a.exp === "5+")){
+      uz.verdict = "no";
+      uz.cautions.push("第二新卒・既卒層が対象です。" + LABELS.exp[a.exp] + "の現職エンジニアには、経験者層向けサービスの方が求人の幅が合います。");
+    } else {
+      uz.verdict = "maybe"; uz.score = 15;
+      uz.cautions.push("対象は第二新卒・既卒・フリーター層です。あなたの状況が対象に当たるか、登録前に公式サイトで確認してください。");
+    }
+  })();
+
+  /* 就職エージェントneo：2027年卒・2028年卒の学生のみ */
+  (function(){
+    if (a.status === "student"){
+      neo.verdict = "ok"; neo.score = 30;
+      neo.reasons.push("2027年卒・2028年卒の学生が対象で、あなたの状況に合います。");
+    } else {
+      neo.verdict = "no";
+      neo.cautions.push("2027年卒・2028年卒の学生が対象のため、社会人の方は対象外です。");
+    }
+  })();
+
+  var rank = { ok: 0, maybe: 1, no: 2 };
+  results.sort(function(x, y){
+    if (rank[x.verdict] !== rank[y.verdict]) return rank[x.verdict] - rank[y.verdict];
+    if (y.score !== x.score) return y.score - x.score;
+    return x.order - y.order;
+  });
+  return results;
+}
+
+/* ---------- 目的・経験に応じた「次の一手」 ---------- */
+function nextSteps(a){
+  if (a.status === "student"){
+    return [
+      "卒業年次が対象（2027年卒・2028年卒）に当たるか、公式サイトで確認する",
+      "希望業界・職種を1つに絞らず、優先順位だけ決めておく",
+      "社会人向けの転職サービスに登録しても対象外になる点に注意する"
+    ];
+  }
+  var byPurpose = {
+    income: [
+      "希望年収の「下限（これを下回るなら転職しない）」と「理想」を分けて数字で持っておく",
+      "プロジェクトごとに規模、役割、成果を数字でメモする。年収交渉の材料になります",
+      "担当者に「希望年収は現実的か。根拠となる求人例はあるか」と聞く"
+    ],
+    workstyle: [
+      "現在の残業時間を数字で把握し、許容できる上限も数字で決めておく（例：今は月40時間、上限は月20時間）",
+      "リモート勤務が「必須」か「希望」かを区別しておく。必須にすると候補は一気に絞られます",
+      "担当者に「求人票にない残業や勤務形態の実態は確認してもらえるか」と聞く"
+    ],
+    skill: [
+      "「今の専門性を深める」のか「新しい領域へ移る」のかを先に決める。狙う求人が変わります",
+      "学びたい技術・領域と、その理由を説明できるようにしておく",
+      "年収が一時的に下がる可能性への許容度を、下限の数字で決めておく"
+    ],
+    info: [
+      "「転職時期は未定」と正直に伝え、どこまで相談できるか聞く",
+      "相場を知りたいのか、選択肢を広げたいのか。目的を1つ決めておく",
+      "無理に選考を進める必要はありません。ペースの希望も最初に伝える"
+    ]
+  };
+  var steps = (byPurpose[a.purpose] || byPurpose.info).slice();
+  steps.push("初回面談で連絡手段・頻度（例：平日19時以降、LINEのみ）とNG条件を先に伝える。不満の核は求人ミスマッチと連絡頻度です");
+  if (a.purpose === "income" || a.purpose === "workstyle")
+    steps.push("オファー時は年収の内訳（固定残業時間・賞与実績・試用期間の給与）を労働条件通知書と並べて書面確認する");
+  if (a.exp === "3-5" || a.exp === "5+")
+    steps.push("経験" + (a.exp === "5+" ? "5年以上" : "3年以上") + "なら、技術だけでなくチームでの役割も言えるようにしておく");
+  else if (a.status !== "second")
+    steps.push("経験が浅い段階では、書類や面接の基本から相談できる範囲を先に確認する");
+  return steps;
+}
+
+function renderResult(){
+  var a = diagState.answers;
+  var ranked = evaluate(a);
+  var top = ranked[0];
+
+  var profile = [LABELS.age[a.age], LABELS.status[a.status], LABELS.exp[a.exp],
+                 LABELS.education[a.education], LABELS.area[a.area], LABELS.purpose[a.purpose]].join(" ／ ");
+
+  var summary;
+  if (top.verdict === "ok"){
+    summary = "<strong>合う相談先があります：" + top.svc.name + "</strong>"
+      + "対象条件とあなたの回答を照らし合わせた結果です。登録前に公式サイトで対象条件の詳細を確認してください。";
+  } else if (top.verdict === "maybe"){
+    summary = "<strong>合うか確認が必要な相談先があります：" + top.svc.name + "</strong>"
+      + "年代などの基本条件は合いますが、確認が要る点が残っています。下の注意書きを読んでから判断してください。";
+  } else {
+    summary = "<strong>このガイドで紹介している相談先は、どれも対象に合いません</strong>"
+      + "正直にお伝えすると、ここで紹介している3件だけでは足りません。対象範囲の広い相談先も含めて探す方が現実的です。下の「次にやること」は、そのまま使えます。";
+  }
+
+  var steps = nextSteps(a);
+  var stepsHTML = '<div class="next-steps"><h3>次にやること</h3><ul>'
+    + steps.map(function(s){ return "<li>" + s + "</li>"; }).join("") + "</ul></div>";
+
+  var verdictLabel = { ok: "条件に合います", maybe: "要確認", no: "対象外" };
+  var cards = ranked.filter(function(res){ return res.verdict !== "no"; }).map(function(res, i){
+    var s = res.svc;
+    var isTop = (i === 0 && res.verdict !== "no");
+    var reasons = res.reasons.length
+      ? '<div class="fit-label">合う理由</div><ul class="reason-list">' + res.reasons.map(function(x){ return "<li>" + x + "</li>"; }).join("") + "</ul>"
+      : "";
+    var cautions = res.cautions.length
+      ? '<div class="caution"><strong>' + (res.verdict === "no" ? "対象外の理由：" : "確認が要る点：") + '</strong>' + res.cautions.join(" ") + "</div>"
+      : "";
+    var action = res.verdict === "no"
+      ? '<div class="no-apply">対象条件に合わないため、登録しても話は始まりません。</div>'
+      : '<div style="margin-top:18px">' + applyButtonHTML(s) + "</div>"
+        + '<p class="apply-note">' + applyNoteHTML(s) + ' 登録する前に、対象条件を確認してください。</p>';
+    return '<div class="result-card' + (isTop ? " first" : "") + '">'
+      + '<div class="result-rank"><span class="rank-badge' + (isTop ? " first" : "") + '">' + (i + 1) + '</span>'
+      + '<div><h3>' + s.name + '<span class="verdict ' + res.verdict + '">' + verdictLabel[res.verdict] + '</span></h3>'
+      + '<p class="operator">' + s.operator + ' ／ 対象：' + s.target + '</p></div></div>'
+      + reasons + cautions + action
+      + "</div>";
+  }).join("");
+  var outList = ranked.filter(function(res){ return res.verdict === "no"; });
+  if (outList.length){
+    cards += '<div class="no-apply" style="text-align:left;margin:0 0 16px"><strong>対象外：</strong>'
+      + outList.map(function(res){ return res.svc.name + "（" + res.cautions.join(" ") + "）"; }).join("／")
+      + "</div>";
+  }
+
+  diagBox.innerHTML =
+    '<div class="diag-progress"><i style="width:100%"></i></div>'
+    + '<div class="diag-meta"><span>チェック結果</span><span>全6問 回答済み</span></div>'
+    + '<h2 class="diag-q" style="margin-bottom:18px">結果</h2>'
+    + '<div class="profile-line"><strong>回答</strong>' + profile + "</div>"
+    + '<div class="result-summary">' + summary + "</div>"
+    + cards
+    + stepsHTML
+    + '<p style="font-size:.85rem;color:var(--sub)"><span class="pr-tag">PR</span>公式サイトへのボタンは広告です。判定は対象条件との適合の目安で、転職の成否は保証しません。</p>'
+    + '<div class="diag-nav" style="justify-content:center">'
+    + '<button type="button" class="btn btn-outline" id="diag-restart">もう一度やる</button>'
+    + '<a class="btn btn-ink" href="#/articles">記事を読む</a>'
+    + "</div>";
+
+  document.getElementById("diag-restart").addEventListener("click", function(){
+    diagState = { step: 0, answers: {}, done: false };
+    renderDiagnosis();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
+
+renderDiagnosis();
+
+/* ============================================================
+   ルーティング（ハッシュベース／GitHub Pagesでも動作）
+   ============================================================ */
+var ROUTES = {
+  "": "view-home", "/": "view-home",
+  "/diagnosis": "view-diagnosis",
+  "/articles": "view-articles",
+  "/article-regret": "view-article-regret",
+  "/article-age": "view-article-age",
+  "/article-purpose": "view-article-purpose",
+  "/about": "view-about"
+};
+var TITLES = {
+  "view-home": "キャリくらべ｜ITエンジニアの転職ガイド",
+  "view-diagnosis": "進め方チェック（6問・約1分）｜キャリくらべ",
+  "view-articles": "ガイド記事｜キャリくらべ",
+  "view-article-regret": "年収は上がったのに、辞めたくなった人たち｜キャリくらべ",
+  "view-article-age": "28歳と34歳では、使える窓口が違う｜キャリくらべ",
+  "view-article-purpose": "年収か、残業か、技術か。先に決めるのは順番｜キャリくらべ",
+  "view-about": "編集部について｜キャリくらべ"
+};
+
+function route(){
+  var hash = location.hash.replace(/^#/, "");
+  /* 記事内の目次アンカー（#age-1 など）はビュー切替しない */
+  if (hash && hash.charAt(0) !== "/"){
+    var target = document.getElementById(hash);
+    if (target){
+      var view = target.closest ? target.closest(".view") : null;
+      if (view && !view.classList.contains("active")){
+        document.querySelectorAll(".view").forEach(function(v){
+          v.classList.toggle("active", v === view);
+        });
+        document.title = TITLES[view.id] || TITLES["view-home"];
+      }
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+    return;
+  }
+  var viewId = ROUTES[hash] || "view-home";
+  document.querySelectorAll(".view").forEach(function(v){
+    v.classList.toggle("active", v.id === viewId);
+  });
+  document.title = TITLES[viewId] || TITLES["view-home"];
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>
