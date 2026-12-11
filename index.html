@@ -1079,14 +1079,18 @@
 
 <script>
 /* ============================================================
-   アフィリエイトリンク設定
-   A8.net で広告リンクを発行したら、下記 "#" を発行されたURLに
-   差し替えるだけで、サイト内の全申込みボタンに反映されます。
+   アフィリエイトリンク設定（A8.net発行済み）
+   サイト内の全申込みボタンに反映されます。
    ============================================================ */
 var AFFILIATE_LINKS = {
-  careerTicket: "#",  /* キャリアチケット転職（レバレジーズ） */
-  uzuz: "#",          /* UZUZ第二新卒 */
-  neo: "#"            /* 就職エージェントneo */
+  careerTicket: "https://px.a8.net/svt/ejp?a8mat=4BCGFN+1NJHWI+2JK4+4GR91U",  /* キャリアチケット転職（レバレジーズ） */
+  uzuz: "https://px.a8.net/svt/ejp?a8mat=4BCGFN+1P4QKY+3XMA+64C3M",          /* UZUZ第二新卒 */
+  neo: "https://px.a8.net/svt/ejp?a8mat=4BCGFN+1O8WIA+3W7M+65WO1"            /* 就職エージェントneo */
+};
+var AFFILIATE_PIXELS = {
+  careerTicket: "https://www14.a8.net/0.gif?a8mat=4BCGFN+1NJHWI+2JK4+4GR91U",
+  uzuz: "https://www11.a8.net/0.gif?a8mat=4BCGFN+1P4QKY+3XMA+64C3M",
+  neo: "https://www16.a8.net/0.gif?a8mat=4BCGFN+1O8WIA+3W7M+65WO1"
 };
 
 var SERVICES = [
@@ -1130,38 +1134,19 @@ function serviceById(id){
   return null;
 }
 
-/* ---------- 申込みボタン（プレースホルダー対応） ---------- */
+/* ---------- 申込みボタン（A8.net広告リンク＋計測用画像） ---------- */
 function applyButtonHTML(svc, label, outline){
-  var url = AFFILIATE_LINKS[svc.id] || "#";
-  var isPlaceholder = (url === "#");
-  var text = (label || (svc.name + "の公式サイトを見る")) + (isPlaceholder ? "（リンク準備中）" : "");
+  var url = AFFILIATE_LINKS[svc.id];
+  var pixel = AFFILIATE_PIXELS[svc.id];
+  var text = label || (svc.name + "の公式サイトを見る");
   return '<a class="btn ' + (outline ? "btn-outline" : "btn-accent") + ' apply-btn" href="' + url + '"'
-    + (isPlaceholder ? ' data-placeholder="1" aria-label="' + svc.name + 'の公式サイトへのリンク（準備中）"' : ' target="_blank" rel="nofollow sponsored noopener"')
-    + '><span class="pr-tag">PR</span>' + text + '</a>';
+    + ' target="_blank" rel="nofollow sponsored noopener"'
+    + '><span class="pr-tag">PR</span>' + text + '</a>'
+    + '<img src="' + pixel + '" width="1" height="1" alt="" style="border:0;width:1px;height:1px">';
 }
 function applyNoteHTML(svc){
-  var isPlaceholder = ((AFFILIATE_LINKS[svc.id] || "#") === "#");
-  return isPlaceholder
-    ? "公式サイトへのリンクは準備中です。"
-    : "リンク先は公式サイトです。";
+  return "リンク先は公式サイトです。";
 }
-
-var toastTimer = null;
-function showToast(msg){
-  var t = document.getElementById("toast");
-  t.textContent = msg;
-  t.classList.add("show");
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 3600);
-}
-
-document.addEventListener("click", function(e){
-  var a = e.target.closest ? e.target.closest("a[data-placeholder]") : null;
-  if (a){
-    e.preventDefault();
-    showToast("公式サイトへのリンクは現在準備中です。");
-  }
-});
 
 /* ---------- トップの掲載サービス表 ---------- */
 (function renderServiceRows(){
